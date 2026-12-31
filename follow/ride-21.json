@@ -1,0 +1,1677 @@
+{
+  "id": "ride-21",
+  "name": "入门提高 · 耐力",
+  "category": "耐力",
+  "level": "入门提高",
+  "eligibility": "能轻松骑90分钟，已习惯每周四骑与变速。",
+  "schemaVersion": 2,
+  "weeks": [
+    {
+      "week": 1,
+      "phase": "建立节奏",
+      "days": [
+        {
+          "day": 1,
+          "weekday": "周一",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "plannedIf": 0,
+          "plannedTss": 0,
+          "slots": []
+        },
+        {
+          "day": 2,
+          "weekday": "周二",
+          "name": "均匀负分段",
+          "kind": "focus",
+          "seconds": 3000,
+          "plannedIf": 0.627,
+          "plannedTss": 32.8,
+          "slots": [
+            {
+              "title": "均匀负分段",
+              "seconds": 3000,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 58
+                },
+                {
+                  "seconds": 360,
+                  "ftpPercent": 63
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 68
+                },
+                {
+                  "seconds": 180,
+                  "ftpPercent": 73
+                },
+                {
+                  "seconds": 1260,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 47
+                }
+              ]
+            }
+          ],
+          "module": "b09",
+          "sourceWeek": 1,
+          "cue": "练习前慢后稳，比较起步和收尾的用力感。剩余耐力段可按恢复情况缩短，保留放松。"
+        },
+        {
+          "day": 3,
+          "weekday": "周三",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "plannedIf": 0,
+          "plannedTss": 0,
+          "slots": []
+        },
+        {
+          "day": 4,
+          "weekday": "周四",
+          "name": "稳定耐力",
+          "kind": "endurance",
+          "seconds": 3600,
+          "plannedIf": 0.63,
+          "plannedTss": 39.7,
+          "slots": [
+            {
+              "title": "稳定耐力",
+              "seconds": 3600,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 3000,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ],
+          "cue": "保持可以完整交谈，偏累就提前收车。"
+        },
+        {
+          "day": 5,
+          "weekday": "周五",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "plannedIf": 0,
+          "plannedTss": 0,
+          "slots": []
+        },
+        {
+          "day": 6,
+          "weekday": "周六",
+          "name": "舒适转速探索",
+          "kind": "skill",
+          "seconds": 7200,
+          "plannedIf": 0.635,
+          "plannedTss": 80.7,
+          "slots": [
+            {
+              "title": "舒适转速探索",
+              "seconds": 7200,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 58
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 58,
+                  "cadence": 85
+                },
+                {
+                  "seconds": 60,
+                  "ftpPercent": 58
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 58,
+                  "cadence": 85
+                },
+                {
+                  "seconds": 60,
+                  "ftpPercent": 58
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 58,
+                  "cadence": 85
+                },
+                {
+                  "seconds": 60,
+                  "ftpPercent": 58
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 58,
+                  "cadence": 85
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 2400,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 47
+                }
+              ]
+            }
+          ],
+          "module": "b01",
+          "sourceWeek": 1,
+          "cue": "保持功率，记录身体不跳动时的舒适转速。剩余耐力段可按恢复情况缩短，保留放松。"
+        },
+        {
+          "day": 7,
+          "weekday": "周日",
+          "name": "轻松耐力",
+          "kind": "endurance",
+          "seconds": 4200,
+          "plannedIf": 0.596,
+          "plannedTss": 41.4,
+          "slots": [
+            {
+              "title": "轻松耐力",
+              "seconds": 4200,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 61
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ],
+          "cue": "保持可以完整交谈，偏累就提前收车。"
+        }
+      ],
+      "seconds": 18000,
+      "plannedTss": 194.6
+    },
+    {
+      "week": 2,
+      "phase": "延长工作段",
+      "days": [
+        {
+          "day": 1,
+          "weekday": "周一",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "plannedIf": 0,
+          "plannedTss": 0,
+          "slots": []
+        },
+        {
+          "day": 2,
+          "weekday": "周二",
+          "name": "均匀负分段",
+          "kind": "focus",
+          "seconds": 3300,
+          "plannedIf": 0.642,
+          "plannedTss": 37.7,
+          "slots": [
+            {
+              "title": "均匀负分段",
+              "seconds": 3300,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 58
+                },
+                {
+                  "seconds": 360,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 360,
+                  "ftpPercent": 70
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 75
+                },
+                {
+                  "seconds": 1380,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 47
+                }
+              ]
+            }
+          ],
+          "module": "b09",
+          "sourceWeek": 2,
+          "cue": "练习前慢后稳，比较起步和收尾的用力感。剩余耐力段可按恢复情况缩短，保留放松。"
+        },
+        {
+          "day": 3,
+          "weekday": "周三",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "plannedIf": 0,
+          "plannedTss": 0,
+          "slots": []
+        },
+        {
+          "day": 4,
+          "weekday": "周四",
+          "name": "稳定耐力",
+          "kind": "endurance",
+          "seconds": 3900,
+          "plannedIf": 0.632,
+          "plannedTss": 43.2,
+          "slots": [
+            {
+              "title": "稳定耐力",
+              "seconds": 3900,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 3300,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ],
+          "cue": "保持可以完整交谈，偏累就提前收车。"
+        },
+        {
+          "day": 5,
+          "weekday": "周五",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "plannedIf": 0,
+          "plannedTss": 0,
+          "slots": []
+        },
+        {
+          "day": 6,
+          "weekday": "周六",
+          "name": "舒适转速探索",
+          "kind": "skill",
+          "seconds": 7800,
+          "plannedIf": 0.634,
+          "plannedTss": 87.2,
+          "slots": [
+            {
+              "title": "舒适转速探索",
+              "seconds": 7800,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 58
+                },
+                {
+                  "seconds": 60,
+                  "ftpPercent": 58,
+                  "cadence": 90
+                },
+                {
+                  "seconds": 60,
+                  "ftpPercent": 58
+                },
+                {
+                  "seconds": 60,
+                  "ftpPercent": 58,
+                  "cadence": 90
+                },
+                {
+                  "seconds": 60,
+                  "ftpPercent": 58
+                },
+                {
+                  "seconds": 60,
+                  "ftpPercent": 58,
+                  "cadence": 90
+                },
+                {
+                  "seconds": 60,
+                  "ftpPercent": 58
+                },
+                {
+                  "seconds": 60,
+                  "ftpPercent": 58,
+                  "cadence": 90
+                },
+                {
+                  "seconds": 60,
+                  "ftpPercent": 58
+                },
+                {
+                  "seconds": 60,
+                  "ftpPercent": 58,
+                  "cadence": 90
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 2760,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 47
+                }
+              ]
+            }
+          ],
+          "module": "b01",
+          "sourceWeek": 2,
+          "cue": "保持功率，记录身体不跳动时的舒适转速。剩余耐力段可按恢复情况缩短，保留放松。"
+        },
+        {
+          "day": 7,
+          "weekday": "周日",
+          "name": "轻松耐力",
+          "kind": "endurance",
+          "seconds": 4500,
+          "plannedIf": 0.597,
+          "plannedTss": 44.5,
+          "slots": [
+            {
+              "title": "轻松耐力",
+              "seconds": 4500,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 61
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 61
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ],
+          "cue": "保持可以完整交谈，偏累就提前收车。"
+        }
+      ],
+      "seconds": 19500,
+      "plannedTss": 212.6
+    },
+    {
+      "week": 3,
+      "phase": "完成首轮",
+      "days": [
+        {
+          "day": 1,
+          "weekday": "周一",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "plannedIf": 0,
+          "plannedTss": 0,
+          "slots": []
+        },
+        {
+          "day": 2,
+          "weekday": "周二",
+          "name": "均匀负分段",
+          "kind": "focus",
+          "seconds": 3900,
+          "plannedIf": 0.649,
+          "plannedTss": 45.7,
+          "slots": [
+            {
+              "title": "均匀负分段",
+              "seconds": 3900,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 58
+                },
+                {
+                  "seconds": 480,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 420,
+                  "ftpPercent": 72
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 77
+                },
+                {
+                  "seconds": 1800,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 47
+                }
+              ]
+            }
+          ],
+          "module": "b09",
+          "sourceWeek": 3,
+          "cue": "练习前慢后稳，比较起步和收尾的用力感。剩余耐力段可按恢复情况缩短，保留放松。"
+        },
+        {
+          "day": 3,
+          "weekday": "周三",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "plannedIf": 0,
+          "plannedTss": 0,
+          "slots": []
+        },
+        {
+          "day": 4,
+          "weekday": "周四",
+          "name": "稳定耐力",
+          "kind": "endurance",
+          "seconds": 4200,
+          "plannedIf": 0.633,
+          "plannedTss": 46.8,
+          "slots": [
+            {
+              "title": "稳定耐力",
+              "seconds": 4200,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ],
+          "cue": "保持可以完整交谈，偏累就提前收车。"
+        },
+        {
+          "day": 5,
+          "weekday": "周五",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "plannedIf": 0,
+          "plannedTss": 0,
+          "slots": []
+        },
+        {
+          "day": 6,
+          "weekday": "周六",
+          "name": "舒适转速探索",
+          "kind": "skill",
+          "seconds": 8400,
+          "plannedIf": 0.636,
+          "plannedTss": 94.3,
+          "slots": [
+            {
+              "title": "舒适转速探索",
+              "seconds": 8400,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 58
+                },
+                {
+                  "seconds": 60,
+                  "ftpPercent": 58,
+                  "cadence": 85
+                },
+                {
+                  "seconds": 60,
+                  "ftpPercent": 58,
+                  "cadence": 90
+                },
+                {
+                  "seconds": 60,
+                  "ftpPercent": 58,
+                  "cadence": 95
+                },
+                {
+                  "seconds": 120,
+                  "ftpPercent": 55
+                },
+                {
+                  "seconds": 60,
+                  "ftpPercent": 58,
+                  "cadence": 85
+                },
+                {
+                  "seconds": 60,
+                  "ftpPercent": 58,
+                  "cadence": 90
+                },
+                {
+                  "seconds": 60,
+                  "ftpPercent": 58,
+                  "cadence": 95
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 3420,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 47
+                }
+              ]
+            }
+          ],
+          "module": "b01",
+          "sourceWeek": 3,
+          "cue": "保持功率，记录身体不跳动时的舒适转速。剩余耐力段可按恢复情况缩短，保留放松。"
+        },
+        {
+          "day": 7,
+          "weekday": "周日",
+          "name": "轻松耐力",
+          "kind": "endurance",
+          "seconds": 4800,
+          "plannedIf": 0.598,
+          "plannedTss": 47.6,
+          "slots": [
+            {
+              "title": "轻松耐力",
+              "seconds": 4800,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 61
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 61
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ],
+          "cue": "保持可以完整交谈，偏累就提前收车。"
+        }
+      ],
+      "seconds": 21300,
+      "plannedTss": 234.4
+    },
+    {
+      "week": 4,
+      "phase": "恢复",
+      "days": [
+        {
+          "day": 1,
+          "weekday": "周一",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "plannedIf": 0,
+          "plannedTss": 0,
+          "slots": []
+        },
+        {
+          "day": 2,
+          "weekday": "周二",
+          "name": "减量耐力",
+          "kind": "endurance",
+          "seconds": 2100,
+          "plannedIf": 0.572,
+          "plannedTss": 19.1,
+          "slots": [
+            {
+              "title": "减量耐力",
+              "seconds": 2100,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 1500,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ],
+          "cue": "本周主动减量，不补课。回顾同功率体感和睡眠。"
+        },
+        {
+          "day": 3,
+          "weekday": "周三",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "plannedIf": 0,
+          "plannedTss": 0,
+          "slots": []
+        },
+        {
+          "day": 4,
+          "weekday": "周四",
+          "name": "减量耐力",
+          "kind": "endurance",
+          "seconds": 2700,
+          "plannedIf": 0.579,
+          "plannedTss": 25.1,
+          "slots": [
+            {
+              "title": "减量耐力",
+              "seconds": 2700,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 2100,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ],
+          "cue": "本周主动减量，不补课。回顾同功率体感和睡眠。"
+        },
+        {
+          "day": 5,
+          "weekday": "周五",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "plannedIf": 0,
+          "plannedTss": 0,
+          "slots": []
+        },
+        {
+          "day": 6,
+          "weekday": "周六",
+          "name": "减量耐力",
+          "kind": "endurance",
+          "seconds": 5100,
+          "plannedIf": 0.589,
+          "plannedTss": 49.2,
+          "slots": [
+            {
+              "title": "减量耐力",
+              "seconds": 5100,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 900,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ],
+          "cue": "本周主动减量，不补课。回顾同功率体感和睡眠。"
+        },
+        {
+          "day": 7,
+          "weekday": "周日",
+          "name": "减量耐力",
+          "kind": "endurance",
+          "seconds": 2100,
+          "plannedIf": 0.572,
+          "plannedTss": 19.1,
+          "slots": [
+            {
+              "title": "减量耐力",
+              "seconds": 2100,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 1500,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ],
+          "cue": "本周主动减量，不补课。回顾同功率体感和睡眠。"
+        }
+      ],
+      "seconds": 12000,
+      "plannedTss": 112.5
+    },
+    {
+      "week": 5,
+      "phase": "转入专项",
+      "days": [
+        {
+          "day": 1,
+          "weekday": "周一",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "plannedIf": 0,
+          "plannedTss": 0,
+          "slots": []
+        },
+        {
+          "day": 2,
+          "weekday": "周二",
+          "name": "从短段到连续",
+          "kind": "focus",
+          "seconds": 3900,
+          "plannedIf": 0.647,
+          "plannedTss": 45.4,
+          "slots": [
+            {
+              "title": "从短段到连续",
+              "seconds": 3900,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 58
+                },
+                {
+                  "seconds": 180,
+                  "ftpPercent": 77
+                },
+                {
+                  "seconds": 120,
+                  "ftpPercent": 52
+                },
+                {
+                  "seconds": 180,
+                  "ftpPercent": 77
+                },
+                {
+                  "seconds": 120,
+                  "ftpPercent": 52
+                },
+                {
+                  "seconds": 180,
+                  "ftpPercent": 77
+                },
+                {
+                  "seconds": 120,
+                  "ftpPercent": 52
+                },
+                {
+                  "seconds": 180,
+                  "ftpPercent": 77
+                },
+                {
+                  "seconds": 1920,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 47
+                }
+              ]
+            }
+          ],
+          "module": "b03",
+          "sourceWeek": 1,
+          "cue": "先稳住呼吸，再逐渐连起分段。剩余耐力段可按恢复情况缩短，保留放松。"
+        },
+        {
+          "day": 3,
+          "weekday": "周三",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "plannedIf": 0,
+          "plannedTss": 0,
+          "slots": []
+        },
+        {
+          "day": 4,
+          "weekday": "周四",
+          "name": "稳定耐力",
+          "kind": "endurance",
+          "seconds": 3900,
+          "plannedIf": 0.632,
+          "plannedTss": 43.2,
+          "slots": [
+            {
+              "title": "稳定耐力",
+              "seconds": 3900,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 3300,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ],
+          "cue": "保持可以完整交谈，偏累就提前收车。"
+        },
+        {
+          "day": 5,
+          "weekday": "周五",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "plannedIf": 0,
+          "plannedTss": 0,
+          "slots": []
+        },
+        {
+          "day": 6,
+          "weekday": "周六",
+          "name": "后半程控速",
+          "kind": "focus",
+          "seconds": 8100,
+          "plannedIf": 0.636,
+          "plannedTss": 91.0,
+          "slots": [
+            {
+              "title": "后半程控速",
+              "seconds": 8100,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 58
+                },
+                {
+                  "seconds": 360,
+                  "ftpPercent": 68
+                },
+                {
+                  "seconds": 720,
+                  "ftpPercent": 57
+                },
+                {
+                  "seconds": 360,
+                  "ftpPercent": 68
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 2160,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 47
+                }
+              ]
+            }
+          ],
+          "module": "b06",
+          "sourceWeek": 1,
+          "cue": "留意同功率下呼吸和体感是否明显变重。剩余耐力段可按恢复情况缩短，保留放松。"
+        },
+        {
+          "day": 7,
+          "weekday": "周日",
+          "name": "轻松耐力",
+          "kind": "endurance",
+          "seconds": 5100,
+          "plannedIf": 0.599,
+          "plannedTss": 50.7,
+          "slots": [
+            {
+              "title": "轻松耐力",
+              "seconds": 5100,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 61
+                },
+                {
+                  "seconds": 900,
+                  "ftpPercent": 61
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ],
+          "cue": "保持可以完整交谈，偏累就提前收车。"
+        }
+      ],
+      "seconds": 21000,
+      "plannedTss": 230.3
+    },
+    {
+      "week": 6,
+      "phase": "巩固",
+      "days": [
+        {
+          "day": 1,
+          "weekday": "周一",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "plannedIf": 0,
+          "plannedTss": 0,
+          "slots": []
+        },
+        {
+          "day": 2,
+          "weekday": "周二",
+          "name": "从短段到连续",
+          "kind": "focus",
+          "seconds": 4200,
+          "plannedIf": 0.661,
+          "plannedTss": 50.9,
+          "slots": [
+            {
+              "title": "从短段到连续",
+              "seconds": 4200,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 58
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 78
+                },
+                {
+                  "seconds": 120,
+                  "ftpPercent": 52
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 78
+                },
+                {
+                  "seconds": 120,
+                  "ftpPercent": 52
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 78
+                },
+                {
+                  "seconds": 2160,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 47
+                }
+              ]
+            }
+          ],
+          "module": "b03",
+          "sourceWeek": 2,
+          "cue": "先稳住呼吸，再逐渐连起分段。剩余耐力段可按恢复情况缩短，保留放松。"
+        },
+        {
+          "day": 3,
+          "weekday": "周三",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "plannedIf": 0,
+          "plannedTss": 0,
+          "slots": []
+        },
+        {
+          "day": 4,
+          "weekday": "周四",
+          "name": "稳定耐力",
+          "kind": "endurance",
+          "seconds": 4500,
+          "plannedIf": 0.634,
+          "plannedTss": 50.3,
+          "slots": [
+            {
+              "title": "稳定耐力",
+              "seconds": 4500,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ],
+          "cue": "保持可以完整交谈，偏累就提前收车。"
+        },
+        {
+          "day": 5,
+          "weekday": "周五",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "plannedIf": 0,
+          "plannedTss": 0,
+          "slots": []
+        },
+        {
+          "day": 6,
+          "weekday": "周六",
+          "name": "后半程控速",
+          "kind": "focus",
+          "seconds": 8700,
+          "plannedIf": 0.637,
+          "plannedTss": 98.1,
+          "slots": [
+            {
+              "title": "后半程控速",
+              "seconds": 8700,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 58
+                },
+                {
+                  "seconds": 480,
+                  "ftpPercent": 68
+                },
+                {
+                  "seconds": 900,
+                  "ftpPercent": 58
+                },
+                {
+                  "seconds": 480,
+                  "ftpPercent": 68
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 2340,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 47
+                }
+              ]
+            }
+          ],
+          "module": "b06",
+          "sourceWeek": 2,
+          "cue": "留意同功率下呼吸和体感是否明显变重。剩余耐力段可按恢复情况缩短，保留放松。"
+        },
+        {
+          "day": 7,
+          "weekday": "周日",
+          "name": "轻松耐力",
+          "kind": "endurance",
+          "seconds": 5400,
+          "plannedIf": 0.599,
+          "plannedTss": 53.8,
+          "slots": [
+            {
+              "title": "轻松耐力",
+              "seconds": 5400,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 61
+                },
+                {
+                  "seconds": 1200,
+                  "ftpPercent": 61
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ],
+          "cue": "保持可以完整交谈，偏累就提前收车。"
+        }
+      ],
+      "seconds": 22800,
+      "plannedTss": 253.1
+    },
+    {
+      "week": 7,
+      "phase": "重点周",
+      "days": [
+        {
+          "day": 1,
+          "weekday": "周一",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "plannedIf": 0,
+          "plannedTss": 0,
+          "slots": []
+        },
+        {
+          "day": 2,
+          "weekday": "周二",
+          "name": "从短段到连续",
+          "kind": "focus",
+          "seconds": 4500,
+          "plannedIf": 0.664,
+          "plannedTss": 55.1,
+          "slots": [
+            {
+              "title": "从短段到连续",
+              "seconds": 4500,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 58
+                },
+                {
+                  "seconds": 480,
+                  "ftpPercent": 78
+                },
+                {
+                  "seconds": 180,
+                  "ftpPercent": 52
+                },
+                {
+                  "seconds": 480,
+                  "ftpPercent": 78
+                },
+                {
+                  "seconds": 2460,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 47
+                }
+              ]
+            }
+          ],
+          "module": "b03",
+          "sourceWeek": 3,
+          "cue": "先稳住呼吸，再逐渐连起分段。剩余耐力段可按恢复情况缩短，保留放松。"
+        },
+        {
+          "day": 3,
+          "weekday": "周三",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "plannedIf": 0,
+          "plannedTss": 0,
+          "slots": []
+        },
+        {
+          "day": 4,
+          "weekday": "周四",
+          "name": "稳定耐力",
+          "kind": "endurance",
+          "seconds": 4800,
+          "plannedIf": 0.635,
+          "plannedTss": 53.8,
+          "slots": [
+            {
+              "title": "稳定耐力",
+              "seconds": 4800,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ],
+          "cue": "保持可以完整交谈，偏累就提前收车。"
+        },
+        {
+          "day": 5,
+          "weekday": "周五",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "plannedIf": 0,
+          "plannedTss": 0,
+          "slots": []
+        },
+        {
+          "day": 6,
+          "weekday": "周六",
+          "name": "后半程控速",
+          "kind": "focus",
+          "seconds": 9300,
+          "plannedIf": 0.638,
+          "plannedTss": 105.1,
+          "slots": [
+            {
+              "title": "后半程控速",
+              "seconds": 9300,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 58
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 68
+                },
+                {
+                  "seconds": 1080,
+                  "ftpPercent": 58
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 68
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 2520,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 47
+                }
+              ]
+            }
+          ],
+          "module": "b06",
+          "sourceWeek": 3,
+          "cue": "留意同功率下呼吸和体感是否明显变重。剩余耐力段可按恢复情况缩短，保留放松。"
+        },
+        {
+          "day": 7,
+          "weekday": "周日",
+          "name": "轻松耐力",
+          "kind": "endurance",
+          "seconds": 5700,
+          "plannedIf": 0.6,
+          "plannedTss": 57.0,
+          "slots": [
+            {
+              "title": "轻松耐力",
+              "seconds": 5700,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 61
+                },
+                {
+                  "seconds": 1500,
+                  "ftpPercent": 61
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ],
+          "cue": "保持可以完整交谈，偏累就提前收车。"
+        }
+      ],
+      "seconds": 24300,
+      "plannedTss": 271.0
+    },
+    {
+      "week": 8,
+      "phase": "减量与回顾",
+      "days": [
+        {
+          "day": 1,
+          "weekday": "周一",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "plannedIf": 0,
+          "plannedTss": 0,
+          "slots": []
+        },
+        {
+          "day": 2,
+          "weekday": "周二",
+          "name": "减量耐力",
+          "kind": "endurance",
+          "seconds": 2700,
+          "plannedIf": 0.579,
+          "plannedTss": 25.1,
+          "slots": [
+            {
+              "title": "减量耐力",
+              "seconds": 2700,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 2100,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ],
+          "cue": "本周主动减量，不补课。回顾同功率体感和睡眠。"
+        },
+        {
+          "day": 3,
+          "weekday": "周三",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "plannedIf": 0,
+          "plannedTss": 0,
+          "slots": []
+        },
+        {
+          "day": 4,
+          "weekday": "周四",
+          "name": "减量耐力",
+          "kind": "endurance",
+          "seconds": 2700,
+          "plannedIf": 0.579,
+          "plannedTss": 25.1,
+          "slots": [
+            {
+              "title": "减量耐力",
+              "seconds": 2700,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 2100,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ],
+          "cue": "本周主动减量，不补课。回顾同功率体感和睡眠。"
+        },
+        {
+          "day": 5,
+          "weekday": "周五",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "plannedIf": 0,
+          "plannedTss": 0,
+          "slots": []
+        },
+        {
+          "day": 6,
+          "weekday": "周六",
+          "name": "减量耐力",
+          "kind": "endurance",
+          "seconds": 5100,
+          "plannedIf": 0.589,
+          "plannedTss": 49.2,
+          "slots": [
+            {
+              "title": "减量耐力",
+              "seconds": 5100,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 900,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ],
+          "cue": "本周主动减量，不补课。回顾同功率体感和睡眠。"
+        },
+        {
+          "day": 7,
+          "weekday": "周日",
+          "name": "减量耐力",
+          "kind": "endurance",
+          "seconds": 2700,
+          "plannedIf": 0.579,
+          "plannedTss": 25.1,
+          "slots": [
+            {
+              "title": "减量耐力",
+              "seconds": 2700,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 2100,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ],
+          "cue": "本周主动减量，不补课。回顾同功率体感和睡眠。"
+        }
+      ],
+      "seconds": 13200,
+      "plannedTss": 124.5
+    }
+  ],
+  "evidence": [
+    {
+      "id": "G",
+      "title": "公共指南",
+      "url": "https://odphp.health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf",
+      "note": "一般成人从少量开始，逐渐增加时间与强度。没有规定本库的功率、周量或级别。"
+    },
+    {
+      "id": "V",
+      "title": "急性对照",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32982801/",
+      "note": "恒功率和变功率骑行的生理反应比较。只支持区分两类负荷，不证明特定比赛战术更优。"
+    },
+    {
+      "id": "C",
+      "title": "教练实践",
+      "url": "https://www.bicycling.com/training/a73640693/cadence-training-plan/",
+      "note": "新手先找到舒适踏频，再在同功率下改变转速。具体转速仅为操作提示，不能推断训练收益。"
+    },
+    {
+      "id": "L",
+      "title": "训练干预",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21812820/",
+      "note": "受训骑手分组做4×4、4×8或4×16分钟，按可持续完成的最高强度执行。借用时长，固定FTP、组数及组合为改编。"
+    },
+    {
+      "id": "D",
+      "title": "观察研究",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38604818/",
+      "note": "职业男性车手完成不同强度的前置做功后表现不同。用于设计前后对照，不能证明具体预疲劳训练有效。"
+    }
+  ]
+}

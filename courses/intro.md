@@ -1,5 +1,9 @@
 # 骑行训练课程库
 
+**想直接跟练？先打开 [八周跟练日历](follow/README.md)** · [下载离线版 ride.html](https://raw.githubusercontent.com/qingxianaaa/cycling-training-library/main/follow/ride.html)
+
+耐力、阈值、爬坡、冲刺、比赛各有五档，共 25 条组合路径。一次选择，按日期查看训练或休息，直接下载当天 FIT / ZWO。保存 HTML 后用浏览器打开。也可在上方日历页面直接下载任一套 ZIP。跟练路径与下方原课表二选一。
+
 **80 套计划 · 20 套入门 / 30 套进阶 / 30 套职业**　｜　2027-01-01
 
 [按方向浏览 47 套四周专项](courses/README.md)　·　[141 堂主课打包下载](courses/sessions.zip)　·　[原有 33 套长周期](#课程目录)　·　[机器可读索引](catalog.json)

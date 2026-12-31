@@ -244,8 +244,10 @@ def build():
     save(src/'README.md','\n'.join(table)+'\n')
     save(ROOT/'catalog.json',cat)
     save(ROOT/'README.md',(src/'intro.md').read_text()+'\n'+(src/'legacy.md').read_text().replace('# 骑行训练课程库 · Cycling Training Library','## 原版长周期 · 33 套',1).replace('全库 **33','原版 **33'))
+    from follow import compile_follow
+    compile_follow()
     files=['README.md','VERIFICATION.md','catalog.json']
-    files+= [f.relative_to(ROOT).as_posix() for dr in ['plans','tools','courses'] for f in (ROOT/dr).rglob('*')
+    files+= [f.relative_to(ROOT).as_posix() for dr in ['plans','tools','courses','follow'] for f in (ROOT/dr).rglob('*')
              if f.is_file() and '__pycache__' not in f.parts]
     save(ROOT/'SHA256SUMS.txt',''.join(hashlib.sha256((ROOT/f).read_bytes()).hexdigest()+'  '+f+'\n' for f in sorted(files)))
 

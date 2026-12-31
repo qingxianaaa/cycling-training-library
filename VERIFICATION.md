@@ -24,3 +24,7 @@ blocks.tsv 每行的元数据依次为编号、方向、名称、来源键、课
 - [Zwift 自定义训练导入](https://support.zwift.com/en_us/-ryGOTVEPs)。
 - FIT 是计划训练指令，非历史骑行记录。每个普通 FIT 目标区间以计划 FTP 百分比为中心上下各 5 个百分点（目标很低时不跨零）；ZWO 使用目标比例中心值。实际码表的 FTP、功率提示和训练台控制逻辑由设备决定。
 - 校验表明文件数据与编排一致，不证明训练效果、所有设备导入支持、WeChat 文件发送或 ERG 实机控制。每套研究来源与适用条件在对应课程页面中；职业风格计划仅为原创编排示例。
+
+## 八周跟练组合
+
+跟练组合独立索引为 follow/index.json，原始课程的 80 项 ID 保持不变。tools/build.py 同时调用 tools/follow.py 编排五档五方向。运行 python3 tools/check_follow.py 检查全部 200 周、940 个训练日和离线页内嵌文件。运行 node tools/check_calendar.js 检查日历、选择和打卡逻辑，使用模拟界面，不等同于浏览器实测。原始 80 套的逐周强度数据见 follow/audit.csv。
