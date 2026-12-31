@@ -1,0 +1,2764 @@
+{
+  "schemaVersion": 1,
+  "id": "professional-sprint-v2",
+  "name": "冲刺专项",
+  "level": "职业",
+  "category": "冲刺",
+  "goal": "提升受控加速、短时高功率重复能力和踏频协调。",
+  "eligibility": "仅供已稳定约12–16小时/周、有比赛经历且能够持续3–4小时有氧的高训练量车手；普通爱好者选基础或进阶计划，不由FTP自动推荐。",
+  "sourceKind": "研究支持",
+  "evidence": [
+    {
+      "id": "PERIOD2023",
+      "title": "骑行训练周期化综述",
+      "note": "逐步改变负荷，兼顾轻松训练与恢复。",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36640771/"
+    },
+    {
+      "id": "CYCLINGMETA2025",
+      "title": "受训骑手强度分布与训练量研究",
+      "note": "比较不同强度分布与训练量对表现的影响。",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39788807/"
+    },
+    {
+      "id": "TAPER2023",
+      "title": "耐力运动赛前减量研究",
+      "note": "减量时保留适当刺激而非完全停止训练。",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37163550/"
+    },
+    {
+      "id": "Z2CONSENSUS2025",
+      "title": "二区训练专家共识",
+      "note": "低强度应结合个人第一阈值和体感，不能只套 FTP 百分比。",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40010355/"
+    },
+    {
+      "id": "SPRINT2020",
+      "title": "精英骑手低强度训练中加入冲刺",
+      "note": "原研究为减量过渡期；本库采用受控功率，非全力冲刺。",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33041839/"
+    },
+    {
+      "id": "HAZELL2010",
+      "title": "短冲刺间歇研究",
+      "note": "原研究采用 10 秒和 30 秒全力冲刺，课程改为目标功率训练。",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20424855/"
+    },
+    {
+      "id": "RON2020",
+      "title": "伦内斯塔德30/15短间歇研究",
+      "note": "原研究3组，每组13次30秒工作、12次15秒恢复；本库强度为改编。",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/sms.13627"
+    },
+    {
+      "id": "WORLDTOUR2023",
+      "title": "两名环法总成绩前五车手备赛研究",
+      "note": "两名车手的备赛训练以低强度为主。",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37709277/"
+    },
+    {
+      "id": "WORLDTOUR2026",
+      "title": "世巡选手赛前训练观察",
+      "note": "低强度训练为主，训练量因人而异。",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13217385/"
+    }
+  ],
+  "weeks": [
+    {
+      "week": 1,
+      "phase": "适应及基线",
+      "seconds": 46800,
+      "plannedTss": 512.2,
+      "days": [
+        {
+          "day": 1,
+          "weekday": "周一",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "slots": []
+        },
+        {
+          "day": 2,
+          "weekday": "周二",
+          "name": "受控加速 6×15秒 · 160%·90分",
+          "kind": "check",
+          "seconds": 5400,
+          "slots": [
+            {
+              "title": "受控加速 6×15秒 · 160%·90分",
+              "seconds": 5400,
+              "steps": [
+                {
+                  "seconds": 720,
+                  "ftpPercent": 55
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 160
+                },
+                {
+                  "seconds": 180,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 160
+                },
+                {
+                  "seconds": 180,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 160
+                },
+                {
+                  "seconds": 180,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 160
+                },
+                {
+                  "seconds": 180,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 160
+                },
+                {
+                  "seconds": 180,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 160
+                },
+                {
+                  "seconds": 3210,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 480,
+                  "ftpPercent": 45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "weekday": "周三",
+          "name": "有氧耐力 150分 · 65%",
+          "kind": "endurance",
+          "seconds": 9000,
+          "slots": [
+            {
+              "title": "有氧耐力 150分 · 65%",
+              "seconds": 9000,
+              "steps": [
+                {
+                  "seconds": 600,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "weekday": "周四",
+          "name": "短冲功率 8×30 秒·120分",
+          "kind": "quality",
+          "seconds": 7200,
+          "slots": [
+            {
+              "title": "短冲功率 8×30 秒·120分",
+              "seconds": 7200,
+              "steps": [
+                {
+                  "seconds": 900,
+                  "ftpPercent": 55
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 150
+                },
+                {
+                  "seconds": 240,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 150
+                },
+                {
+                  "seconds": 240,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 150
+                },
+                {
+                  "seconds": 240,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 150
+                },
+                {
+                  "seconds": 240,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 150
+                },
+                {
+                  "seconds": 240,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 150
+                },
+                {
+                  "seconds": 240,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 150
+                },
+                {
+                  "seconds": 240,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 150
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 180,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": 5,
+          "weekday": "周五",
+          "name": "有氧耐力 60分 · 50%",
+          "kind": "recovery",
+          "seconds": 3600,
+          "slots": [
+            {
+              "title": "有氧耐力 60分 · 50%",
+              "seconds": 3600,
+              "steps": [
+                {
+                  "seconds": 600,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 2400,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": 6,
+          "weekday": "周六",
+          "name": "有氧耐力 210分 · 65%",
+          "kind": "endurance",
+          "seconds": 12600,
+          "slots": [
+            {
+              "title": "有氧耐力 210分 · 65%",
+              "seconds": 12600,
+              "steps": [
+                {
+                  "seconds": 600,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": 7,
+          "weekday": "周日",
+          "name": "有氧耐力 150分 · 60%",
+          "kind": "endurance",
+          "seconds": 9000,
+          "slots": [
+            {
+              "title": "有氧耐力 150分 · 60%",
+              "seconds": 9000,
+              "steps": [
+                {
+                  "seconds": 600,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 45
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "week": 2,
+      "phase": "建立负荷",
+      "seconds": 56100,
+      "plannedTss": 620.8,
+      "days": [
+        {
+          "day": 1,
+          "weekday": "周一",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "slots": []
+        },
+        {
+          "day": 2,
+          "weekday": "周二",
+          "name": "受控加速 8×15秒 · 165%·165分",
+          "kind": "quality",
+          "seconds": 9900,
+          "slots": [
+            {
+              "title": "受控加速 8×15秒 · 165%·165分",
+              "seconds": 9900,
+              "steps": [
+                {
+                  "seconds": 720,
+                  "ftpPercent": 55
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 165
+                },
+                {
+                  "seconds": 180,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 165
+                },
+                {
+                  "seconds": 180,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 165
+                },
+                {
+                  "seconds": 180,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 165
+                },
+                {
+                  "seconds": 180,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 165
+                },
+                {
+                  "seconds": 180,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 165
+                },
+                {
+                  "seconds": 180,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 165
+                },
+                {
+                  "seconds": 180,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 165
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 120,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 480,
+                  "ftpPercent": 45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "weekday": "周三",
+          "name": "有氧耐力 155分 · 65%",
+          "kind": "endurance",
+          "seconds": 9300,
+          "slots": [
+            {
+              "title": "有氧耐力 155分 · 65%",
+              "seconds": 9300,
+              "steps": [
+                {
+                  "seconds": 600,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 900,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "weekday": "周四",
+          "name": "30/15 单组 · 13 次·150分",
+          "kind": "quality",
+          "seconds": 9000,
+          "slots": [
+            {
+              "title": "30/15 单组 · 13 次·150分",
+              "seconds": 9000,
+              "steps": [
+                {
+                  "seconds": 900,
+                  "ftpPercent": 55
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 125
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 63
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 125
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 63
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 125
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 63
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 125
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 63
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 125
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 63
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 125
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 63
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 125
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 63
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 125
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 63
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 125
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 63
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 125
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 63
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 125
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 63
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 125
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 63
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 125
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 3330,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": 5,
+          "weekday": "周五",
+          "name": "有氧耐力 75分 · 50%",
+          "kind": "recovery",
+          "seconds": 4500,
+          "slots": [
+            {
+              "title": "有氧耐力 75分 · 50%",
+              "seconds": 4500,
+              "steps": [
+                {
+                  "seconds": 600,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 3300,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": 6,
+          "weekday": "周六",
+          "name": "有氧耐力 215分 · 65%",
+          "kind": "endurance",
+          "seconds": 12900,
+          "slots": [
+            {
+              "title": "有氧耐力 215分 · 65%",
+              "seconds": 12900,
+              "steps": [
+                {
+                  "seconds": 600,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 900,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": 7,
+          "weekday": "周日",
+          "name": "有氧耐力 175分 · 60%",
+          "kind": "endurance",
+          "seconds": 10500,
+          "slots": [
+            {
+              "title": "有氧耐力 175分 · 60%",
+              "seconds": 10500,
+              "steps": [
+                {
+                  "seconds": 600,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 2100,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 45
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "week": 3,
+      "phase": "递进",
+      "seconds": 63900,
+      "plannedTss": 704.9,
+      "days": [
+        {
+          "day": 1,
+          "weekday": "周一",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "slots": []
+        },
+        {
+          "day": 2,
+          "weekday": "周二",
+          "name": "受控加速 8×20秒 · 165%·180分",
+          "kind": "quality",
+          "seconds": 10800,
+          "slots": [
+            {
+              "title": "受控加速 8×20秒 · 165%·180分",
+              "seconds": 10800,
+              "steps": [
+                {
+                  "seconds": 720,
+                  "ftpPercent": 55
+                },
+                {
+                  "seconds": 20,
+                  "ftpPercent": 165
+                },
+                {
+                  "seconds": 240,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 20,
+                  "ftpPercent": 165
+                },
+                {
+                  "seconds": 240,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 20,
+                  "ftpPercent": 165
+                },
+                {
+                  "seconds": 240,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 20,
+                  "ftpPercent": 165
+                },
+                {
+                  "seconds": 240,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 20,
+                  "ftpPercent": 165
+                },
+                {
+                  "seconds": 240,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 20,
+                  "ftpPercent": 165
+                },
+                {
+                  "seconds": 240,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 20,
+                  "ftpPercent": 165
+                },
+                {
+                  "seconds": 240,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 20,
+                  "ftpPercent": 165
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 560,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 480,
+                  "ftpPercent": 45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "weekday": "周三",
+          "name": "有氧耐力 180分 · 65%",
+          "kind": "endurance",
+          "seconds": 10800,
+          "slots": [
+            {
+              "title": "有氧耐力 180分 · 65%",
+              "seconds": 10800,
+              "steps": [
+                {
+                  "seconds": 600,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 2400,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "weekday": "周四",
+          "name": "短冲功率 8×30 秒·165分",
+          "kind": "quality",
+          "seconds": 9900,
+          "slots": [
+            {
+              "title": "短冲功率 8×30 秒·165分",
+              "seconds": 9900,
+              "steps": [
+                {
+                  "seconds": 900,
+                  "ftpPercent": 55
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 150
+                },
+                {
+                  "seconds": 240,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 150
+                },
+                {
+                  "seconds": 240,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 150
+                },
+                {
+                  "seconds": 240,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 150
+                },
+                {
+                  "seconds": 240,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 150
+                },
+                {
+                  "seconds": 240,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 150
+                },
+                {
+                  "seconds": 240,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 150
+                },
+                {
+                  "seconds": 240,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 150
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 2880,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": 5,
+          "weekday": "周五",
+          "name": "有氧耐力 90分 · 50%",
+          "kind": "recovery",
+          "seconds": 5400,
+          "slots": [
+            {
+              "title": "有氧耐力 90分 · 50%",
+              "seconds": 5400,
+              "steps": [
+                {
+                  "seconds": 600,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": 6,
+          "weekday": "周六",
+          "name": "有氧耐力 240分 · 65%",
+          "kind": "endurance",
+          "seconds": 14400,
+          "slots": [
+            {
+              "title": "有氧耐力 240分 · 65%",
+              "seconds": 14400,
+              "steps": [
+                {
+                  "seconds": 600,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 2400,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": 7,
+          "weekday": "周日",
+          "name": "有氧耐力 210分 · 60%",
+          "kind": "endurance",
+          "seconds": 12600,
+          "slots": [
+            {
+              "title": "有氧耐力 210分 · 60%",
+              "seconds": 12600,
+              "steps": [
+                {
+                  "seconds": 600,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 45
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "week": 4,
+      "phase": "恢复",
+      "seconds": 35400,
+      "plannedTss": 370.7,
+      "days": [
+        {
+          "day": 1,
+          "weekday": "周一",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "slots": []
+        },
+        {
+          "day": 2,
+          "weekday": "周二",
+          "name": "受控加速 4×15秒 · 145%·105分",
+          "kind": "quality",
+          "seconds": 6300,
+          "slots": [
+            {
+              "title": "受控加速 4×15秒 · 145%·105分",
+              "seconds": 6300,
+              "steps": [
+                {
+                  "seconds": 720,
+                  "ftpPercent": 55
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 145
+                },
+                {
+                  "seconds": 180,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 145
+                },
+                {
+                  "seconds": 180,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 145
+                },
+                {
+                  "seconds": 180,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 145
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 900,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 480,
+                  "ftpPercent": 45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "weekday": "周三",
+          "name": "有氧耐力 100分 · 65%",
+          "kind": "endurance",
+          "seconds": 6000,
+          "slots": [
+            {
+              "title": "有氧耐力 100分 · 65%",
+              "seconds": 6000,
+              "steps": [
+                {
+                  "seconds": 600,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 1200,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "weekday": "周四",
+          "name": "有氧耐力 90分 · 65%",
+          "kind": "endurance",
+          "seconds": 5400,
+          "slots": [
+            {
+              "title": "有氧耐力 90分 · 65%",
+              "seconds": 5400,
+              "steps": [
+                {
+                  "seconds": 600,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": 5,
+          "weekday": "周五",
+          "name": "有氧耐力 45分 · 50%",
+          "kind": "recovery",
+          "seconds": 2700,
+          "slots": [
+            {
+              "title": "有氧耐力 45分 · 50%",
+              "seconds": 2700,
+              "steps": [
+                {
+                  "seconds": 600,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 1500,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": 6,
+          "weekday": "周六",
+          "name": "有氧耐力 150分 · 65%",
+          "kind": "endurance",
+          "seconds": 9000,
+          "slots": [
+            {
+              "title": "有氧耐力 150分 · 65%",
+              "seconds": 9000,
+              "steps": [
+                {
+                  "seconds": 600,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": 7,
+          "weekday": "周日",
+          "name": "有氧耐力 100分 · 60%",
+          "kind": "endurance",
+          "seconds": 6000,
+          "slots": [
+            {
+              "title": "有氧耐力 100分 · 60%",
+              "seconds": 6000,
+              "steps": [
+                {
+                  "seconds": 600,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 1200,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 45
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "week": 5,
+      "phase": "专项一",
+      "seconds": 63900,
+      "plannedTss": 715.8,
+      "days": [
+        {
+          "day": 1,
+          "weekday": "周一",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "slots": []
+        },
+        {
+          "day": 2,
+          "weekday": "周二",
+          "name": "受控加速 8×20秒 · 170%·180分",
+          "kind": "quality",
+          "seconds": 10800,
+          "slots": [
+            {
+              "title": "受控加速 8×20秒 · 170%·180分",
+              "seconds": 10800,
+              "steps": [
+                {
+                  "seconds": 720,
+                  "ftpPercent": 55
+                },
+                {
+                  "seconds": 20,
+                  "ftpPercent": 170
+                },
+                {
+                  "seconds": 240,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 20,
+                  "ftpPercent": 170
+                },
+                {
+                  "seconds": 240,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 20,
+                  "ftpPercent": 170
+                },
+                {
+                  "seconds": 240,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 20,
+                  "ftpPercent": 170
+                },
+                {
+                  "seconds": 240,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 20,
+                  "ftpPercent": 170
+                },
+                {
+                  "seconds": 240,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 20,
+                  "ftpPercent": 170
+                },
+                {
+                  "seconds": 240,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 20,
+                  "ftpPercent": 170
+                },
+                {
+                  "seconds": 240,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 20,
+                  "ftpPercent": 170
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 560,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 480,
+                  "ftpPercent": 45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "weekday": "周三",
+          "name": "有氧耐力 180分 · 65%",
+          "kind": "endurance",
+          "seconds": 10800,
+          "slots": [
+            {
+              "title": "有氧耐力 180分 · 65%",
+              "seconds": 10800,
+              "steps": [
+                {
+                  "seconds": 600,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 2400,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "weekday": "周四",
+          "name": "短冲耐受 12×30 秒·165分",
+          "kind": "quality",
+          "seconds": 9900,
+          "slots": [
+            {
+              "title": "短冲耐受 12×30 秒·165分",
+              "seconds": 9900,
+              "steps": [
+                {
+                  "seconds": 900,
+                  "ftpPercent": 55
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 155
+                },
+                {
+                  "seconds": 270,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 155
+                },
+                {
+                  "seconds": 270,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 155
+                },
+                {
+                  "seconds": 270,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 155
+                },
+                {
+                  "seconds": 270,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 155
+                },
+                {
+                  "seconds": 270,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 155
+                },
+                {
+                  "seconds": 270,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 155
+                },
+                {
+                  "seconds": 270,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 155
+                },
+                {
+                  "seconds": 270,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 155
+                },
+                {
+                  "seconds": 270,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 155
+                },
+                {
+                  "seconds": 270,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 155
+                },
+                {
+                  "seconds": 270,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 155
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 1470,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": 5,
+          "weekday": "周五",
+          "name": "有氧耐力 90分 · 50%",
+          "kind": "recovery",
+          "seconds": 5400,
+          "slots": [
+            {
+              "title": "有氧耐力 90分 · 50%",
+              "seconds": 5400,
+              "steps": [
+                {
+                  "seconds": 600,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": 6,
+          "weekday": "周六",
+          "name": "有氧耐力 240分 · 65%",
+          "kind": "endurance",
+          "seconds": 14400,
+          "slots": [
+            {
+              "title": "有氧耐力 240分 · 65%",
+              "seconds": 14400,
+              "steps": [
+                {
+                  "seconds": 600,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 2400,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": 7,
+          "weekday": "周日",
+          "name": "有氧耐力 210分 · 60%",
+          "kind": "endurance",
+          "seconds": 12600,
+          "slots": [
+            {
+              "title": "有氧耐力 210分 · 60%",
+              "seconds": 12600,
+              "steps": [
+                {
+                  "seconds": 600,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 45
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "week": 6,
+      "phase": "专项二",
+      "seconds": 67500,
+      "plannedTss": 744.8,
+      "days": [
+        {
+          "day": 1,
+          "weekday": "周一",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "slots": []
+        },
+        {
+          "day": 2,
+          "weekday": "周二",
+          "name": "受控加速 10×15秒 · 170%·195分",
+          "kind": "quality",
+          "seconds": 11700,
+          "slots": [
+            {
+              "title": "受控加速 10×15秒 · 170%·195分",
+              "seconds": 11700,
+              "steps": [
+                {
+                  "seconds": 720,
+                  "ftpPercent": 55
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 170
+                },
+                {
+                  "seconds": 180,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 170
+                },
+                {
+                  "seconds": 180,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 170
+                },
+                {
+                  "seconds": 180,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 170
+                },
+                {
+                  "seconds": 180,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 170
+                },
+                {
+                  "seconds": 180,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 170
+                },
+                {
+                  "seconds": 180,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 170
+                },
+                {
+                  "seconds": 180,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 170
+                },
+                {
+                  "seconds": 180,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 170
+                },
+                {
+                  "seconds": 180,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 170
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 1530,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 480,
+                  "ftpPercent": 45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "weekday": "周三",
+          "name": "有氧耐力 195分 · 65%",
+          "kind": "endurance",
+          "seconds": 11700,
+          "slots": [
+            {
+              "title": "有氧耐力 195分 · 65%",
+              "seconds": 11700,
+              "steps": [
+                {
+                  "seconds": 600,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 3300,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "weekday": "周四",
+          "name": "30/15 双组 · 2×7·180分",
+          "kind": "quality",
+          "seconds": 10800,
+          "slots": [
+            {
+              "title": "30/15 双组 · 2×7·180分",
+              "seconds": 10800,
+              "steps": [
+                {
+                  "seconds": 900,
+                  "ftpPercent": 55
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 120
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 120
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 120
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 120
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 120
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 120
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 120
+                },
+                {
+                  "seconds": 180,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 120
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 120
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 120
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 120
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 120
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 120
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 120
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 1320,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": 5,
+          "weekday": "周五",
+          "name": "有氧耐力 90分 · 50%",
+          "kind": "recovery",
+          "seconds": 5400,
+          "slots": [
+            {
+              "title": "有氧耐力 90分 · 50%",
+              "seconds": 5400,
+              "steps": [
+                {
+                  "seconds": 600,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": 6,
+          "weekday": "周六",
+          "name": "有氧耐力 240分 · 65%",
+          "kind": "endurance",
+          "seconds": 14400,
+          "slots": [
+            {
+              "title": "有氧耐力 240分 · 65%",
+              "seconds": 14400,
+              "steps": [
+                {
+                  "seconds": 600,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 2400,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": 7,
+          "weekday": "周日",
+          "name": "有氧耐力 225分 · 60%",
+          "kind": "endurance",
+          "seconds": 13500,
+          "slots": [
+            {
+              "title": "有氧耐力 225分 · 60%",
+              "seconds": 13500,
+              "steps": [
+                {
+                  "seconds": 600,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 1500,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 45
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "week": 7,
+      "phase": "峰值训练周",
+      "seconds": 71100,
+      "plannedTss": 801.9,
+      "days": [
+        {
+          "day": 1,
+          "weekday": "周一",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "slots": []
+        },
+        {
+          "day": 2,
+          "weekday": "周二",
+          "name": "受控加速 10×20秒 · 175%·210分",
+          "kind": "quality",
+          "seconds": 12600,
+          "slots": [
+            {
+              "title": "受控加速 10×20秒 · 175%·210分",
+              "seconds": 12600,
+              "steps": [
+                {
+                  "seconds": 720,
+                  "ftpPercent": 55
+                },
+                {
+                  "seconds": 20,
+                  "ftpPercent": 175
+                },
+                {
+                  "seconds": 240,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 20,
+                  "ftpPercent": 175
+                },
+                {
+                  "seconds": 240,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 20,
+                  "ftpPercent": 175
+                },
+                {
+                  "seconds": 240,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 20,
+                  "ftpPercent": 175
+                },
+                {
+                  "seconds": 240,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 20,
+                  "ftpPercent": 175
+                },
+                {
+                  "seconds": 240,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 20,
+                  "ftpPercent": 175
+                },
+                {
+                  "seconds": 240,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 20,
+                  "ftpPercent": 175
+                },
+                {
+                  "seconds": 240,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 20,
+                  "ftpPercent": 175
+                },
+                {
+                  "seconds": 240,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 20,
+                  "ftpPercent": 175
+                },
+                {
+                  "seconds": 240,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 20,
+                  "ftpPercent": 175
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 1840,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 480,
+                  "ftpPercent": 45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "weekday": "周三",
+          "name": "有氧耐力 210分 · 65%",
+          "kind": "endurance",
+          "seconds": 12600,
+          "slots": [
+            {
+              "title": "有氧耐力 210分 · 65%",
+              "seconds": 12600,
+              "steps": [
+                {
+                  "seconds": 600,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "weekday": "周四",
+          "name": "短冲耐受 12×30 秒·195分",
+          "kind": "quality",
+          "seconds": 11700,
+          "slots": [
+            {
+              "title": "短冲耐受 12×30 秒·195分",
+              "seconds": 11700,
+              "steps": [
+                {
+                  "seconds": 900,
+                  "ftpPercent": 55
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 155
+                },
+                {
+                  "seconds": 270,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 155
+                },
+                {
+                  "seconds": 270,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 155
+                },
+                {
+                  "seconds": 270,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 155
+                },
+                {
+                  "seconds": 270,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 155
+                },
+                {
+                  "seconds": 270,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 155
+                },
+                {
+                  "seconds": 270,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 155
+                },
+                {
+                  "seconds": 270,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 155
+                },
+                {
+                  "seconds": 270,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 155
+                },
+                {
+                  "seconds": 270,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 155
+                },
+                {
+                  "seconds": 270,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 155
+                },
+                {
+                  "seconds": 270,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 155
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 3270,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": 5,
+          "weekday": "周五",
+          "name": "有氧耐力 90分 · 50%",
+          "kind": "recovery",
+          "seconds": 5400,
+          "slots": [
+            {
+              "title": "有氧耐力 90分 · 50%",
+              "seconds": 5400,
+              "steps": [
+                {
+                  "seconds": 600,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": 6,
+          "weekday": "周六",
+          "name": "有氧耐力 240分 · 65%",
+          "kind": "endurance",
+          "seconds": 14400,
+          "slots": [
+            {
+              "title": "有氧耐力 240分 · 65%",
+              "seconds": 14400,
+              "steps": [
+                {
+                  "seconds": 600,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 2400,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": 7,
+          "weekday": "周日",
+          "name": "有氧耐力 240分 · 60%",
+          "kind": "endurance",
+          "seconds": 14400,
+          "slots": [
+            {
+              "title": "有氧耐力 240分 · 60%",
+              "seconds": 14400,
+              "steps": [
+                {
+                  "seconds": 600,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 2400,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 45
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "week": 8,
+      "phase": "减量及复测",
+      "seconds": 33900,
+      "plannedTss": 353.4,
+      "days": [
+        {
+          "day": 1,
+          "weekday": "周一",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "slots": []
+        },
+        {
+          "day": 2,
+          "weekday": "周二",
+          "name": "受控加速 6×15秒 · 160%·90分",
+          "kind": "check",
+          "seconds": 5400,
+          "slots": [
+            {
+              "title": "受控加速 6×15秒 · 160%·90分",
+              "seconds": 5400,
+              "steps": [
+                {
+                  "seconds": 720,
+                  "ftpPercent": 55
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 160
+                },
+                {
+                  "seconds": 180,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 160
+                },
+                {
+                  "seconds": 180,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 160
+                },
+                {
+                  "seconds": 180,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 160
+                },
+                {
+                  "seconds": 180,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 160
+                },
+                {
+                  "seconds": 180,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 15,
+                  "ftpPercent": 160
+                },
+                {
+                  "seconds": 3210,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 480,
+                  "ftpPercent": 45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "weekday": "周三",
+          "name": "有氧耐力 100分 · 65%",
+          "kind": "endurance",
+          "seconds": 6000,
+          "slots": [
+            {
+              "title": "有氧耐力 100分 · 65%",
+              "seconds": 6000,
+              "steps": [
+                {
+                  "seconds": 600,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 1200,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "weekday": "周四",
+          "name": "有氧耐力 90分 · 65%",
+          "kind": "endurance",
+          "seconds": 5400,
+          "slots": [
+            {
+              "title": "有氧耐力 90分 · 65%",
+              "seconds": 5400,
+              "steps": [
+                {
+                  "seconds": 600,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": 5,
+          "weekday": "周五",
+          "name": "有氧耐力 45分 · 50%",
+          "kind": "recovery",
+          "seconds": 2700,
+          "slots": [
+            {
+              "title": "有氧耐力 45分 · 50%",
+              "seconds": 2700,
+              "steps": [
+                {
+                  "seconds": 600,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 1500,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": 6,
+          "weekday": "周六",
+          "name": "有氧耐力 130分 · 65%",
+          "kind": "endurance",
+          "seconds": 7800,
+          "slots": [
+            {
+              "title": "有氧耐力 130分 · 65%",
+              "seconds": 7800,
+              "steps": [
+                {
+                  "seconds": 600,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 3000,
+                  "ftpPercent": 65
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": 7,
+          "weekday": "周日",
+          "name": "有氧耐力 110分 · 60%",
+          "kind": "endurance",
+          "seconds": 6600,
+          "slots": [
+            {
+              "title": "有氧耐力 110分 · 60%",
+              "seconds": 6600,
+              "steps": [
+                {
+                  "seconds": 600,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 1800,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 45
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
