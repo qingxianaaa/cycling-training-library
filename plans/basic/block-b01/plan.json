@@ -1,0 +1,654 @@
+{
+  "schemaVersion": 2,
+  "id": "block-b01",
+  "name": "舒适转速探索",
+  "level": "基础",
+  "category": "踏频",
+  "goal": "保持功率，记录身体不跳动时的舒适转速",
+  "eligibility": "已能轻松连续骑30分钟。首次骑车可先选原库从零到一小时。",
+  "sourceKind": "公开资料改编",
+  "evidence": [
+    {
+      "id": "G",
+      "title": "公共指南",
+      "url": "https://odphp.health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf",
+      "note": "一般成人从少量开始，逐渐增加时间与强度。没有规定本库的功率、周量或级别。"
+    },
+    {
+      "id": "C",
+      "title": "教练实践",
+      "url": "https://www.bicycling.com/training/a73640693/cadence-training-plan/",
+      "note": "新手先找到舒适踏频，再在同功率下改变转速。具体转速仅为操作提示，不能推断训练收益。"
+    }
+  ],
+  "weeks": [
+    {
+      "week": 1,
+      "phase": "适应",
+      "seconds": 4500,
+      "plannedTss": 40.4,
+      "days": [
+        {
+          "day": 1,
+          "weekday": "周一",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "plannedIf": 0,
+          "plannedTss": 0,
+          "slots": []
+        },
+        {
+          "day": 2,
+          "weekday": "周二",
+          "name": "舒适转速探索 · 适应",
+          "kind": "focus",
+          "seconds": 1200,
+          "plannedIf": 0.536,
+          "plannedTss": 9.6,
+          "slots": [
+            {
+              "title": "舒适转速探索 · 适应",
+              "seconds": 1200,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 58
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 58,
+                  "cadence": 85
+                },
+                {
+                  "seconds": 60,
+                  "ftpPercent": 58
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 58,
+                  "cadence": 85
+                },
+                {
+                  "seconds": 60,
+                  "ftpPercent": 58
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 58,
+                  "cadence": 85
+                },
+                {
+                  "seconds": 60,
+                  "ftpPercent": 58
+                },
+                {
+                  "seconds": 30,
+                  "ftpPercent": 58,
+                  "cadence": 85
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 47
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "weekday": "周三",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "plannedIf": 0,
+          "plannedTss": 0,
+          "slots": []
+        },
+        {
+          "day": 4,
+          "weekday": "周四",
+          "name": "耐力骑",
+          "kind": "endurance",
+          "seconds": 1500,
+          "plannedIf": 0.575,
+          "plannedTss": 13.8,
+          "slots": [
+            {
+              "title": "耐力骑",
+              "seconds": 1500,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 900,
+                  "ftpPercent": 62
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": 5,
+          "weekday": "周五",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "plannedIf": 0,
+          "plannedTss": 0,
+          "slots": []
+        },
+        {
+          "day": 6,
+          "weekday": "周六",
+          "name": "耐力骑",
+          "kind": "endurance",
+          "seconds": 1800,
+          "plannedIf": 0.583,
+          "plannedTss": 17.0,
+          "slots": [
+            {
+              "title": "耐力骑",
+              "seconds": 1800,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 1200,
+                  "ftpPercent": 62
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": 7,
+          "weekday": "周日",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "plannedIf": 0,
+          "plannedTss": 0,
+          "slots": []
+        }
+      ]
+    },
+    {
+      "week": 2,
+      "phase": "递进",
+      "seconds": 5040,
+      "plannedTss": 45.9,
+      "days": [
+        {
+          "day": 1,
+          "weekday": "周一",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "plannedIf": 0,
+          "plannedTss": 0,
+          "slots": []
+        },
+        {
+          "day": 2,
+          "weekday": "周二",
+          "name": "舒适转速探索 · 递进",
+          "kind": "focus",
+          "seconds": 1440,
+          "plannedIf": 0.544,
+          "plannedTss": 11.9,
+          "slots": [
+            {
+              "title": "舒适转速探索 · 递进",
+              "seconds": 1440,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 58
+                },
+                {
+                  "seconds": 60,
+                  "ftpPercent": 58,
+                  "cadence": 90
+                },
+                {
+                  "seconds": 60,
+                  "ftpPercent": 58
+                },
+                {
+                  "seconds": 60,
+                  "ftpPercent": 58,
+                  "cadence": 90
+                },
+                {
+                  "seconds": 60,
+                  "ftpPercent": 58
+                },
+                {
+                  "seconds": 60,
+                  "ftpPercent": 58,
+                  "cadence": 90
+                },
+                {
+                  "seconds": 60,
+                  "ftpPercent": 58
+                },
+                {
+                  "seconds": 60,
+                  "ftpPercent": 58,
+                  "cadence": 90
+                },
+                {
+                  "seconds": 60,
+                  "ftpPercent": 58
+                },
+                {
+                  "seconds": 60,
+                  "ftpPercent": 58,
+                  "cadence": 90
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 47
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "weekday": "周三",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "plannedIf": 0,
+          "plannedTss": 0,
+          "slots": []
+        },
+        {
+          "day": 4,
+          "weekday": "周四",
+          "name": "耐力骑",
+          "kind": "endurance",
+          "seconds": 1500,
+          "plannedIf": 0.575,
+          "plannedTss": 13.8,
+          "slots": [
+            {
+              "title": "耐力骑",
+              "seconds": 1500,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 900,
+                  "ftpPercent": 62
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": 5,
+          "weekday": "周五",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "plannedIf": 0,
+          "plannedTss": 0,
+          "slots": []
+        },
+        {
+          "day": 6,
+          "weekday": "周六",
+          "name": "耐力骑",
+          "kind": "endurance",
+          "seconds": 2100,
+          "plannedIf": 0.589,
+          "plannedTss": 20.2,
+          "slots": [
+            {
+              "title": "耐力骑",
+              "seconds": 2100,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 1500,
+                  "ftpPercent": 62
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": 7,
+          "weekday": "周日",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "plannedIf": 0,
+          "plannedTss": 0,
+          "slots": []
+        }
+      ]
+    },
+    {
+      "week": 3,
+      "phase": "专项",
+      "seconds": 5280,
+      "plannedTss": 48.5,
+      "days": [
+        {
+          "day": 1,
+          "weekday": "周一",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "plannedIf": 0,
+          "plannedTss": 0,
+          "slots": []
+        },
+        {
+          "day": 2,
+          "weekday": "周二",
+          "name": "舒适转速探索 · 专项",
+          "kind": "focus",
+          "seconds": 1380,
+          "plannedIf": 0.54,
+          "plannedTss": 11.2,
+          "slots": [
+            {
+              "title": "舒适转速探索 · 专项",
+              "seconds": 1380,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 58
+                },
+                {
+                  "seconds": 60,
+                  "ftpPercent": 58,
+                  "cadence": 85
+                },
+                {
+                  "seconds": 60,
+                  "ftpPercent": 58,
+                  "cadence": 90
+                },
+                {
+                  "seconds": 60,
+                  "ftpPercent": 58,
+                  "cadence": 95
+                },
+                {
+                  "seconds": 120,
+                  "ftpPercent": 55
+                },
+                {
+                  "seconds": 60,
+                  "ftpPercent": 58,
+                  "cadence": 85
+                },
+                {
+                  "seconds": 60,
+                  "ftpPercent": 58,
+                  "cadence": 90
+                },
+                {
+                  "seconds": 60,
+                  "ftpPercent": 58,
+                  "cadence": 95
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 47
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "weekday": "周三",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "plannedIf": 0,
+          "plannedTss": 0,
+          "slots": []
+        },
+        {
+          "day": 4,
+          "weekday": "周四",
+          "name": "耐力骑",
+          "kind": "endurance",
+          "seconds": 1500,
+          "plannedIf": 0.575,
+          "plannedTss": 13.8,
+          "slots": [
+            {
+              "title": "耐力骑",
+              "seconds": 1500,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 900,
+                  "ftpPercent": 62
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": 5,
+          "weekday": "周五",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "plannedIf": 0,
+          "plannedTss": 0,
+          "slots": []
+        },
+        {
+          "day": 6,
+          "weekday": "周六",
+          "name": "耐力骑",
+          "kind": "endurance",
+          "seconds": 2400,
+          "plannedIf": 0.593,
+          "plannedTss": 23.5,
+          "slots": [
+            {
+              "title": "耐力骑",
+              "seconds": 2400,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 1800,
+                  "ftpPercent": 62
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": 7,
+          "weekday": "周日",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "plannedIf": 0,
+          "plannedTss": 0,
+          "slots": []
+        }
+      ]
+    },
+    {
+      "week": 4,
+      "phase": "减量",
+      "seconds": 3000,
+      "plannedTss": 27.5,
+      "days": [
+        {
+          "day": 1,
+          "weekday": "周一",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "plannedIf": 0,
+          "plannedTss": 0,
+          "slots": []
+        },
+        {
+          "day": 2,
+          "weekday": "周二",
+          "name": "耐力骑",
+          "kind": "endurance",
+          "seconds": 1200,
+          "plannedIf": 0.561,
+          "plannedTss": 10.5,
+          "slots": [
+            {
+              "title": "耐力骑",
+              "seconds": 1200,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 62
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "weekday": "周三",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "plannedIf": 0,
+          "plannedTss": 0,
+          "slots": []
+        },
+        {
+          "day": 4,
+          "weekday": "周四",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "plannedIf": 0,
+          "plannedTss": 0,
+          "slots": []
+        },
+        {
+          "day": 5,
+          "weekday": "周五",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "plannedIf": 0,
+          "plannedTss": 0,
+          "slots": []
+        },
+        {
+          "day": 6,
+          "weekday": "周六",
+          "name": "耐力骑",
+          "kind": "endurance",
+          "seconds": 1800,
+          "plannedIf": 0.583,
+          "plannedTss": 17.0,
+          "slots": [
+            {
+              "title": "耐力骑",
+              "seconds": 1800,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 1200,
+                  "ftpPercent": 62
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": 7,
+          "weekday": "周日",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "plannedIf": 0,
+          "plannedTss": 0,
+          "slots": []
+        }
+      ]
+    }
+  ]
+}
