@@ -7,7 +7,7 @@ from xml.etree import ElementTree as ET
 def check():
     payload=json.loads((OUT/'ride.html').read_text().split('const plans=',1)[1].split(';\nconst $=',1)[0])
     catalog=json.loads((OUT/'index.json').read_text())
-    assert len(payload)==len(catalog)==25
+    assert len(payload)==len(catalog)==15
     count=0
     serials=set()
     for p,c in zip(payload,catalog):
@@ -46,6 +46,20 @@ def check():
                     assert json.loads(z.read(f"JSON/W{w['week']:02d}/{key}.json"))==d
             assert files==len(z.namelist())
             assert p==orig
-    print('PASS 25 plans, 200 weeks,',count,'workouts')
+    main=json.loads((ROOT/'catalog.json').read_text())['plans']
+    assert [entry['id'] for entry in main]==[p['id'] for p in payload]
+    for i,p in enumerate(payload):
+        assert p['level']==['基础','进阶','职业'][i//5]
+        assert all((ROOT/main[i][k]).exists() for k in ['guide','data','download'])
+        if i>=5:
+            assert main[i]['peakTss']>main[i-5]['peakTss']
+    def steps(goal,day):
+        return payload[10+goal]['weeks'][6]['days'][day-1]['slots'][0]['steps']
+    assert [x['seconds']//60 for x in steps(1,2) if x['ftpPercent']==100]==[15,12,12,10,10,8]
+    assert sum(x['seconds']==40 for x in steps(2,2))==27
+    assert steps(3,6)[-2]['seconds']==15
+    assert sum(x['seconds']==40 for x in steps(4,2))==24
+    assert count==580
+    print('PASS 15 plans, 120 weeks,',count,'workouts')
 if __name__=='__main__':
     check()

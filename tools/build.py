@@ -242,8 +242,7 @@ def build():
                         put(bundle,session['level']+'/'+session['category']+'/'+key+'/'+name.split('/')[-1],z.read(name))
     save(src/'sessions.json',sessions)
     save(src/'README.md','\n'.join(table)+'\n')
-    save(ROOT/'catalog.json',cat)
-    save(ROOT/'README.md',(src/'intro.md').read_text()+'\n'+(src/'legacy.md').read_text().replace('# 骑行训练课程库 · Cycling Training Library','## 原版长周期 · 33 套',1).replace('全库 **33','原版 **33'))
+    save(src/'archive.json',cat)
     from follow import compile_follow
     compile_follow()
     files=['README.md','VERIFICATION.md','catalog.json']

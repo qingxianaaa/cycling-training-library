@@ -7,10 +7,11 @@ from export import ROOT, export
 from verify import fit_steps, merge
 
 def check():
-    catalog=json.loads((ROOT/'catalog.json').read_text())['plans']
+    catalog=json.loads((ROOT/'courses/archive.json').read_text())['plans']
+    catalog+=json.loads((ROOT/'catalog.json').read_text())['plans']
     with tempfile.TemporaryDirectory() as folder:
         path=Path(folder)/'selection.zip'
-        for pid,week,day in [('block-b02',1,2),('block-p01',3,None),('block-p04',None,None),
+        for pid,week,day in [('plan-32',7,2),('block-b02',1,2),('block-p01',3,None),('block-p04',None,None),
                              ('pro-ronnestad-v2',7,2),('pro-sola-v2',None,None)]:
             item=next(c for c in catalog if c['id']==pid)
             p=json.loads((ROOT/item['data']).read_text())

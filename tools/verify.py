@@ -71,7 +71,7 @@ def fit_steps(data, cadence_check=None):
     return merge(expanded),serial,name,n,repeat
 
 def main():
-    catalog=json.loads((ROOT/'catalog.json').read_text())
+    catalog=json.loads((ROOT/'courses/archive.json').read_text())
     assert len(catalog['plans'])==80
     counts=Counter();names=set();serials=set();repeated=0;max_steps=0
     assert len({i['id'] for i in catalog['plans']})==80

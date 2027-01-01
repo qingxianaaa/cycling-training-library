@@ -2,27 +2,27 @@
 <html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>骑行训练 · 八周跟练</title>
 <style>
-*{box-sizing:border-box}body{margin:auto;max-width:880px;padding:20px;background:#f2f5f4;color:#142e34;font:16px/1.55 system-ui,sans-serif}h1,h2,p{margin:6px 0 14px}h1{font-size:27px}h2{font-size:22px}header{padding:8px 0}small,summary{color:#386369}section,details{background:white;padding:18px;border-radius:16px;margin:12px 0}summary{cursor:pointer;font-weight:bold}.row{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}label{flex:1 0 144px;font-size:14px}input,select,button,a{border:1px solid #c4d6d4;border-radius:9px;padding:10px;font:inherit;background:white;color:#133337;cursor:pointer}input,select{width:100%;display:block;margin-top:5px;font-size:16px}button.active,a,button.primary{background:#07695f;color:white;border-color:#07695f;text-decoration:none}#weeks,#days{display:grid;grid-template-columns:repeat(8,1fr);gap:4px}#days{grid-template-columns:repeat(7,1fr)}#weeks button,#days button{padding:7px 0;font-size:13px;font-variant-numeric:tabular-nums}#note,#safe{color:#944807;font-size:15px}#curve{display:flex;align-items:end;height:104px;padding-top:10px;background:repeating-linear-gradient(0deg,#edf3f3 0 1px,transparent 1px 25%)}#curve span{min-width:1px}#cue{white-space:pre-line}ol{padding-left:26px}footer{font-size:13px;color:#47696b}#status{font-weight:600}button:disabled{cursor:default;opacity:.5}@media(max-width:520px){body{padding:10px}section,details{padding:12px}#weeks button,#days button{font-size:12px}label{flex-basis:125px}}
+*{box-sizing:border-box}body{margin:auto;max-width:880px;padding:20px;background:#f2f5f4;color:#142e34;font:16px/1.55 system-ui,sans-serif}h1,h2,p{margin:6px 0 14px}h1{font-size:27px}h2{font-size:22px}header{padding:8px 0}small,summary{color:#386369}section,details{background:white;padding:18px;border-radius:16px;margin:12px 0}summary{cursor:pointer;font-weight:bold}.row{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}label{flex:1 0 144px;font-size:14px}input,select,button,a{border:1px solid #c4d6d4;border-radius:9px;padding:10px;font:inherit;background:white;color:#133337;cursor:pointer}label{min-width:0}input,select{width:100%;display:block;margin-top:5px;font-size:16px}button.active,a,button.primary{background:#07695f;color:white;border-color:#07695f;text-decoration:none}#weeks,#days{display:grid;grid-template-columns:repeat(8,1fr);gap:4px}#days{grid-template-columns:repeat(7,1fr)}#weeks button,#days button{padding:7px 0;font-size:13px;font-variant-numeric:tabular-nums}#note,#safe{color:#944807;font-size:15px}#curve{display:flex;align-items:end;height:104px;padding-top:10px;background:repeating-linear-gradient(0deg,#edf3f3 0 1px,transparent 1px 25%)}#curve span{min-width:0}#cue{white-space:pre-line}ol{padding-left:26px}footer{font-size:13px;color:#47696b}#status{font-weight:600}button:disabled{cursor:default;opacity:.5}@media(max-width:520px){body{padding:10px}section,details{padding:12px}#weeks button,#days button{font-size:12px}label{flex-basis:125px}}
 </style>
 <header><small>CYCLING TRAINING LIBRARY　/　08 WEEKS</small><h1>今天骑什么？</h1></header>
-<details open id="setup"><summary>选择方向与训练量</summary>
-<div class="row"><label>训练方向<select id="goal"><option>耐力</option><option>阈值</option><option>爬坡</option><option>冲刺</option><option>比赛</option></select></label><label>起始周一<input type="date" id="start"></label></div>
-<div class="row"><label>近四周平均小时 / 周<input id="hours" type="number" min="0" step=".1"></label><label>每周最多可用小时<input id="cap" type="number" min="0" step=".1"></label><label>周均骑行 TSS（可选）<input id="load" type="number" min="0"></label></div>
-<div class="row"><button id="suggest" class="primary">按近期负荷筛选</button><label>手选或降档<select id="level"><option>入门</option><option>入门提高</option><option>进阶</option><option>进阶提高</option><option>职业</option></select></label></div>
-<div id="note"></div><p id="entry"></p><button id="confirm">确认符合条件，按日期跟练</button>
+<details open id="setup"><summary>选等级和目标</summary>
+<div class="row"><label>等级<select id="level"><option>基础</option><option>进阶</option><option>职业</option></select></label>
+<label>目标<select id="goal"><option>耐力</option><option>阈值</option><option>爬坡</option><option>冲刺</option><option>比赛变速</option></select></label></div>
+<strong id="role"></strong><p id="aim"></p><small id="entry"></small>
+<div class="row"><label>从哪周开始<input type="date" id="start"></label><button class="primary" id="confirm">开始跟练</button></div><div id="note"></div>
 </details>
 <section><div id="status"></div><small>周次与预计 TSS</small><div id="weeks" class="row"></div><p id="week"></p><div id="days" class="row"></div><button id="today">回到今天</button></section>
 <section><small id="date"></small><h2 id="name"></h2><p id="stats"></p><div id="curve"></div><p id="cue"></p>
 <div class="row"><button id="skip">没恢复，今天休息</button><button id="done">完成打卡</button></div>
 <div id="downloads" class="row"></div><details id="detail"><summary>查看功率与踏频步骤</summary><ol id="steps"></ol></details>
 <p id="safe"></p></section>
-<footer>漏练不补。短加速按体感控制，踏频仅供参考。异常胸痛、晕厥或异常气短请停止并就医。训练量筛选仅作参考，不能判断医学风险。打卡只保存在浏览器本地，换浏览器或清理缓存可能丢失。<details><summary>资料及改编边界</summary><div id="sources"></div></details></footer>
+<footer>错过的课不用补。打卡记录保存在本机浏览器。<details><summary>训练资料</summary><div id="sources"></div></details></footer>
 <script>
 const plans=/*DATA*/;
-const $=id=>document.getElementById(id), ids=['level','goal','start','hours','cap','load'];
+const $=id=>document.getElementById(id), ids=['level','goal','start'];
 const iso=d=>[d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-');
-const key='ride-v1';
-let marks={},active='',w=0,d=0;
+const key='ride-v2';
+let marks={},active='',w=0,d=1;
 let now=new Date();now.setDate(now.getDate()+(8-now.getDay())%7);$('start').value=iso(now);
 try{const v=JSON.parse(localStorage.getItem(key));if(v){for(const id of ids)$(id).value=v[id];marks=v.marks||{};active=v.active||''}}catch{}
 function save(){try{localStorage.setItem(key,JSON.stringify({...Object.fromEntries(ids.map(i=>[i,$(i).value])),marks,active}))}catch{$('note').textContent='本浏览器不能保存进度，请记下起始日期。'}}
@@ -32,7 +32,6 @@ const stamp=()=>token()+'-'+w+'-'+d;
 const valid=()=>$('start').value && new Date($('start').value+'T12:00:00').getDay()===1;
 const time=s=>(Math.floor(s/3600)?Math.floor(s/3600)+'时':'')+(Math.floor(s%3600/60)?Math.floor(s%3600/60)+'分':'')+(s%60?s%60+'秒':'')||'休息';
 const cap=p=>Math.max(...p.weeks.map(a=>a.seconds))/3600;
-const fits=p=>p.weeks[0].seconds/3600<=+$('hours').value && cap(p)<=+$('cap').value && (!$('load').value||p.weeks[0].plannedTss<=+$('load').value);
 function btn(box,txt,on,fn){let b=document.createElement('button');b.innerHTML=txt;b.className=on?'active':'';b.onclick=fn;$(box).append(b)}
 function today(){
  if(!valid()){$('note').textContent='请选择周一作为第 1 天。';return}
@@ -42,8 +41,10 @@ function today(){
 }
 function render(){
  let p=plan(),week=p.weeks[w],day=week.days[d],mark=marks[stamp()],rest=mark==='休息'||!day.seconds;
+ $('role').textContent=p.rider?p.rider+' · '+p.role:p.name;
+ $('aim').textContent=p.goal;
  $('entry').textContent=p.eligibility+' 首周 '+time(p.weeks[0].seconds)+' / '+Math.round(p.weeks[0].plannedTss)+' TSS，峰值周 '+time(cap(p)*3600)+'，最长一骑 '+time(Math.max(...p.weeks.flatMap(a=>a.days.map(b=>b.seconds))))+'。';
- $('status').textContent=p.name+(active===token()?' · 跟练中':' · 预览');
+ $('status').textContent=p.name+(p.rider?' · '+p.rider:'')+(active===token()?' · 跟练中':' · 预览');
  for(let id of ['weeks','days','downloads','curve','steps','sources'])$(id).replaceChildren();
  p.weeks.forEach((a,i)=>btn('weeks','W'+(i+1)+'<br>'+Math.round(a.plannedTss),w===i,()=>{w=i;render()}));
  $('week').textContent=week.phase+' · '+time(week.seconds)+' · '+Math.round(week.plannedTss)+' TSS';
@@ -52,8 +53,8 @@ function render(){
  $('date').textContent=(valid()?iso(dt):'请选择周一')+' · '+day.weekday+' · 第 '+(w+1)+' 周';
  $('name').textContent=rest?'休息日':day.name;
  $('stats').textContent=rest?'无需训练':time(day.seconds)+' · IF '+day.plannedIf+' · 预计 '+day.plannedTss+' TSS';
- $('cue').textContent=rest?'不补课，不把今天的训练挤到明天。':day.cue;
- $('safe').textContent=rest?'':day.kind==='focus'?'若热身明显吃力或睡眠很差，取消今天的重点课。':'轻松段能交谈，感觉累就缩短。';
+ $('cue').textContent=rest?'今天休息，下一次照日历骑。':(day.module?'骑到 '+time(day.workStart)+' 开始主练，共 '+time(day.workSeconds)+'。\n':'')+day.cue;
+ $('safe').textContent=rest?'':day.kind==='focus'?'热身后腿还是很沉，就把今天改成休息日。':'';
  $('done').hidden=rest;$('skip').hidden=!day.seconds;$('skip').textContent=mark==='休息'?'撤销休息':'没恢复，今天休息';
  $('done').textContent=mark==='完成'?'撤销完成':'完成打卡';
  $('curve').hidden=rest;$('curve').style.display=rest?'none':'flex';$('detail').hidden=rest;
@@ -65,14 +66,11 @@ function render(){
   }
   for(const ext of ['fit','zwo']){let a=document.createElement('a');a.href='data:application/octet-stream;base64,'+day[ext];a.download=day.key+'.'+ext;a.textContent='下载 '+ext.toUpperCase();$('downloads').append(a)}
  }
- for(const e of p.evidence){let line=document.createElement('p');line.textContent=e.title+' · '+e.note+' '+e.url;$('sources').append(line)}
+ for(const e of p.evidence){let line=document.createElement('p');line.textContent=e.title+' · '+e.note+' ';let ref=document.createElement('a');ref.href=e.url;ref.textContent='原文';ref.style.cssText='padding:0 4px;display:inline-block';line.append(ref);$('sources').append(line)}
 }
-function reset(){active='';w=d=0;$('note').textContent='';render()}
+function reset(){active='';w=0;d=1;$('note').textContent='';render()}
 ids.forEach(id=>$(id).onchange=reset);
-$('suggest').onclick=()=>{let p=plans.filter(p=>p.category===$('goal').value&&fits(p)).pop();
- $('level').selectedIndex=p?plans.indexOf(p)/5|0:0;reset();
- $('note').textContent=p?'请核对最长单次、训练天数和经验。第一次做间歇请降档。':'没有匹配档位。请改选原库轻量或限时计划，当前仅预览。'};
-$('confirm').onclick=()=>{if(!valid()||!fits(plan())){$('note').textContent='请选择起始周一，填写近期时长与上限，确保档位未超过可用时间和近期负荷。';return}
+$('confirm').onclick=()=>{if(!valid()){$('note').textContent='请选择一个星期一。';return}
  active=token();save();$('setup').open=false;today()};
 $('today').onclick=today;
 for(let [id,state] of [['skip','休息'],['done','完成']])$(id).onclick=()=>{if(active!==token()){$('setup').open=true;$('note').textContent='预览可下载，打卡请先确认计划。';return}

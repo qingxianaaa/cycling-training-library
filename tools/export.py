@@ -119,6 +119,7 @@ if __name__=='__main__':
     if args.day is not None and args.week is None or args.ftp is not None and args.ftp<=0:
         parser.error('单日需同时指定周次，FTP 必须为正数')
     plans=json.loads((ROOT/'catalog.json').read_text())['plans']
+    plans+=json.loads((ROOT/'courses/archive.json').read_text())['plans']
     item=next((p for p in plans if p['id']==args.plan),None)
     if not item:
         parser.error('未找到课程')

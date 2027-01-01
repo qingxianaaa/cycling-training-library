@@ -11,14 +11,13 @@ function launch(){
  return els;
 }
 const e=launch();
-e.goal.value='比赛';e.goal.selectedIndex=4;e.hours.value='16';e.cap.value='21';e.load.value='750';e.start.value='2027-01-04';
-e.suggest.onclick();assert.equal(e.level.selectedIndex,4);
+e.goal.value='比赛变速';e.goal.selectedIndex=4;e.level.selectedIndex=2;e.start.value='2027-01-04';
+e.level.onchange();assert.match(e.role.textContent,/波加查/);
 e.confirm.onclick();assert.match(e.date.textContent,/2027-01-05/);
 e.weeks.children[6].onclick();e.days.children[1].onclick();assert.match(e.name.textContent,/40\/20/);
-assert.equal(e.downloads.children[0].download,'GY-ride-55-W07-D2.fit');
+assert.equal(e.downloads.children[0].download,'GY-plan-35-W07-D2.fit');
 e.skip.onclick();assert.equal(e.downloads.children.length,0);
 e.skip.onclick();e.done.onclick();assert.equal(e.done.textContent,'撤销完成');
 e.today.onclick();assert.match(e.date.textContent,/2027-01-05/);
-e.hours.value='3';e.suggest.onclick();assert.match(e.note.textContent,/没有匹配/);
-e.start.value='2027-01-05';e.confirm.onclick();assert.match(e.note.textContent,/请选择起始周一/);
+e.start.value='2027-01-05';e.confirm.onclick();assert.match(e.note.textContent,/请选择一个星期一/);
 console.log('PASS calendar logic, selection, downloads and rest');

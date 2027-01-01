@@ -1,0 +1,2783 @@
+{
+  "id": "plan-33",
+  "name": "职业 · 爬坡",
+  "category": "爬坡",
+  "level": "职业",
+  "eligibility": "每周骑六天，习惯四到五小时的长骑和一周两次重点训练。",
+  "goal": "在坡上换挡调节踏频，到了最后一座坡还能再提一次速。",
+  "rider": "兰达",
+  "role": "山地爬坡",
+  "schemaVersion": 2,
+  "weeks": [
+    {
+      "week": 1,
+      "phase": "建立节奏",
+      "days": [
+        {
+          "day": 1,
+          "weekday": "周一",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "plannedIf": 0,
+          "plannedTss": 0,
+          "slots": []
+        },
+        {
+          "day": 2,
+          "weekday": "周二",
+          "name": "换踏频爬坡",
+          "kind": "focus",
+          "seconds": 9900,
+          "plannedIf": 0.727,
+          "plannedTss": 145.5,
+          "slots": [
+            {
+              "title": "换踏频爬坡",
+              "seconds": 9900,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 70
+                },
+                {
+                  "seconds": 180,
+                  "ftpPercent": 92,
+                  "cadence": 70
+                },
+                {
+                  "seconds": 120,
+                  "ftpPercent": 92,
+                  "cadence": 90
+                },
+                {
+                  "seconds": 180,
+                  "ftpPercent": 92,
+                  "cadence": 70
+                },
+                {
+                  "seconds": 120,
+                  "ftpPercent": 92,
+                  "cadence": 90
+                },
+                {
+                  "seconds": 180,
+                  "ftpPercent": 92,
+                  "cadence": 70
+                },
+                {
+                  "seconds": 120,
+                  "ftpPercent": 92,
+                  "cadence": 90
+                },
+                {
+                  "seconds": 1800,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 180,
+                  "ftpPercent": 92,
+                  "cadence": 70
+                },
+                {
+                  "seconds": 120,
+                  "ftpPercent": 92,
+                  "cadence": 90
+                },
+                {
+                  "seconds": 180,
+                  "ftpPercent": 92,
+                  "cadence": 70
+                },
+                {
+                  "seconds": 120,
+                  "ftpPercent": 92,
+                  "cadence": 90
+                },
+                {
+                  "seconds": 180,
+                  "ftpPercent": 92,
+                  "cadence": 70
+                },
+                {
+                  "seconds": 120,
+                  "ftpPercent": 92,
+                  "cadence": 90
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 69
+                },
+                {
+                  "seconds": 1200,
+                  "ftpPercent": 69
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 48
+                }
+              ]
+            }
+          ],
+          "module": "WT-2",
+          "sourceWeek": 1,
+          "workStart": 900,
+          "workSeconds": 3600,
+          "cue": "每三分钟换轻档，提转两分钟。换挡前后保持功率平稳，关节不舒服就用自然踏频。"
+        },
+        {
+          "day": 3,
+          "weekday": "周三",
+          "name": "轻松耐力",
+          "kind": "endurance",
+          "seconds": 10800,
+          "plannedIf": 0.634,
+          "plannedTss": 120.5,
+          "slots": [
+            {
+              "title": "轻松耐力",
+              "seconds": 10800,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 64
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 64
+                },
+                {
+                  "seconds": 3000,
+                  "ftpPercent": 64
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ],
+          "cue": "今天骑到能轻松聊天的程度，最后五分钟放慢。"
+        },
+        {
+          "day": 4,
+          "weekday": "周四",
+          "name": "稳定耐力",
+          "kind": "endurance",
+          "seconds": 9300,
+          "plannedIf": 0.681,
+          "plannedTss": 120.0,
+          "slots": [
+            {
+              "title": "稳定耐力",
+              "seconds": 9300,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 69
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 69
+                },
+                {
+                  "seconds": 1500,
+                  "ftpPercent": 69
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ],
+          "cue": "今天骑到能轻松聊天的程度，最后五分钟放慢。"
+        },
+        {
+          "day": 5,
+          "weekday": "周五",
+          "name": "轻松恢复",
+          "kind": "recovery",
+          "seconds": 3300,
+          "plannedIf": 0.495,
+          "plannedTss": 22.5,
+          "slots": [
+            {
+              "title": "轻松恢复",
+              "seconds": 3300,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 2700,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ],
+          "cue": "今天骑到能轻松聊天的程度，最后五分钟放慢。"
+        },
+        {
+          "day": 6,
+          "weekday": "周六",
+          "name": "长坡接进攻",
+          "kind": "focus",
+          "seconds": 14400,
+          "plannedIf": 0.728,
+          "plannedTss": 212.0,
+          "slots": [
+            {
+              "title": "长坡接进攻",
+              "seconds": 14400,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 70
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 69
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 69
+                },
+                {
+                  "seconds": 2700,
+                  "ftpPercent": 69
+                },
+                {
+                  "seconds": 1200,
+                  "ftpPercent": 91
+                },
+                {
+                  "seconds": 1200,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 240,
+                  "ftpPercent": 99
+                },
+                {
+                  "seconds": 60,
+                  "ftpPercent": 115
+                },
+                {
+                  "seconds": 240,
+                  "ftpPercent": 99
+                },
+                {
+                  "seconds": 60,
+                  "ftpPercent": 115
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 48
+                }
+              ]
+            }
+          ],
+          "module": "WT-2",
+          "sourceWeek": 1,
+          "workStart": 10800,
+          "workSeconds": 3000,
+          "cue": "第一座坡留一点力。第二座坡每稳骑四分钟就加速一分钟，随后回到阈值附近。"
+        },
+        {
+          "day": 7,
+          "weekday": "周日",
+          "name": "轻松耐力",
+          "kind": "endurance",
+          "seconds": 11700,
+          "plannedIf": 0.634,
+          "plannedTss": 130.8,
+          "slots": [
+            {
+              "title": "轻松耐力",
+              "seconds": 11700,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 64
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 64
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 64
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 64
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ],
+          "cue": "今天骑到能轻松聊天的程度，最后五分钟放慢。"
+        }
+      ],
+      "seconds": 59400,
+      "plannedTss": 751.3
+    },
+    {
+      "week": 2,
+      "phase": "延长工作段",
+      "days": [
+        {
+          "day": 1,
+          "weekday": "周一",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "plannedIf": 0,
+          "plannedTss": 0,
+          "slots": []
+        },
+        {
+          "day": 2,
+          "weekday": "周二",
+          "name": "换踏频爬坡",
+          "kind": "focus",
+          "seconds": 10500,
+          "plannedIf": 0.736,
+          "plannedTss": 158.1,
+          "slots": [
+            {
+              "title": "换踏频爬坡",
+              "seconds": 10500,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 70
+                },
+                {
+                  "seconds": 180,
+                  "ftpPercent": 95,
+                  "cadence": 65
+                },
+                {
+                  "seconds": 120,
+                  "ftpPercent": 95,
+                  "cadence": 90
+                },
+                {
+                  "seconds": 180,
+                  "ftpPercent": 95,
+                  "cadence": 65
+                },
+                {
+                  "seconds": 120,
+                  "ftpPercent": 95,
+                  "cadence": 90
+                },
+                {
+                  "seconds": 180,
+                  "ftpPercent": 95,
+                  "cadence": 65
+                },
+                {
+                  "seconds": 120,
+                  "ftpPercent": 95,
+                  "cadence": 90
+                },
+                {
+                  "seconds": 1800,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 180,
+                  "ftpPercent": 95,
+                  "cadence": 65
+                },
+                {
+                  "seconds": 120,
+                  "ftpPercent": 95,
+                  "cadence": 90
+                },
+                {
+                  "seconds": 180,
+                  "ftpPercent": 95,
+                  "cadence": 65
+                },
+                {
+                  "seconds": 120,
+                  "ftpPercent": 95,
+                  "cadence": 90
+                },
+                {
+                  "seconds": 180,
+                  "ftpPercent": 95,
+                  "cadence": 65
+                },
+                {
+                  "seconds": 120,
+                  "ftpPercent": 95,
+                  "cadence": 90
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 69
+                },
+                {
+                  "seconds": 1800,
+                  "ftpPercent": 69
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 48
+                }
+              ]
+            }
+          ],
+          "module": "WT-2",
+          "sourceWeek": 2,
+          "workStart": 900,
+          "workSeconds": 3600,
+          "cue": "每三分钟换轻档，提转两分钟。换挡前后保持功率平稳，关节不舒服就用自然踏频。"
+        },
+        {
+          "day": 3,
+          "weekday": "周三",
+          "name": "轻松耐力",
+          "kind": "endurance",
+          "seconds": 11700,
+          "plannedIf": 0.634,
+          "plannedTss": 130.8,
+          "slots": [
+            {
+              "title": "轻松耐力",
+              "seconds": 11700,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 64
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 64
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 64
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 64
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ],
+          "cue": "今天骑到能轻松聊天的程度，最后五分钟放慢。"
+        },
+        {
+          "day": 4,
+          "weekday": "周四",
+          "name": "稳定耐力",
+          "kind": "endurance",
+          "seconds": 9900,
+          "plannedIf": 0.682,
+          "plannedTss": 127.9,
+          "slots": [
+            {
+              "title": "稳定耐力",
+              "seconds": 9900,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 69
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 69
+                },
+                {
+                  "seconds": 2100,
+                  "ftpPercent": 69
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ],
+          "cue": "今天骑到能轻松聊天的程度，最后五分钟放慢。"
+        },
+        {
+          "day": 5,
+          "weekday": "周五",
+          "name": "轻松恢复",
+          "kind": "recovery",
+          "seconds": 3600,
+          "plannedIf": 0.496,
+          "plannedTss": 24.6,
+          "slots": [
+            {
+              "title": "轻松恢复",
+              "seconds": 3600,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 3000,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ],
+          "cue": "今天骑到能轻松聊天的程度，最后五分钟放慢。"
+        },
+        {
+          "day": 6,
+          "weekday": "周六",
+          "name": "长坡接进攻",
+          "kind": "focus",
+          "seconds": 15300,
+          "plannedIf": 0.732,
+          "plannedTss": 227.5,
+          "slots": [
+            {
+              "title": "长坡接进攻",
+              "seconds": 15300,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 70
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 69
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 69
+                },
+                {
+                  "seconds": 3300,
+                  "ftpPercent": 69
+                },
+                {
+                  "seconds": 1500,
+                  "ftpPercent": 91
+                },
+                {
+                  "seconds": 1200,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 240,
+                  "ftpPercent": 99
+                },
+                {
+                  "seconds": 60,
+                  "ftpPercent": 115
+                },
+                {
+                  "seconds": 240,
+                  "ftpPercent": 99
+                },
+                {
+                  "seconds": 60,
+                  "ftpPercent": 115
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 48
+                }
+              ]
+            }
+          ],
+          "module": "WT-2",
+          "sourceWeek": 2,
+          "workStart": 11400,
+          "workSeconds": 3300,
+          "cue": "第一座坡留一点力。第二座坡每稳骑四分钟就加速一分钟，随后回到阈值附近。"
+        },
+        {
+          "day": 7,
+          "weekday": "周日",
+          "name": "轻松耐力",
+          "kind": "endurance",
+          "seconds": 12600,
+          "plannedIf": 0.635,
+          "plannedTss": 141.0,
+          "slots": [
+            {
+              "title": "轻松耐力",
+              "seconds": 12600,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 64
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 64
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 64
+                },
+                {
+                  "seconds": 1200,
+                  "ftpPercent": 64
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ],
+          "cue": "今天骑到能轻松聊天的程度，最后五分钟放慢。"
+        }
+      ],
+      "seconds": 63600,
+      "plannedTss": 809.9
+    },
+    {
+      "week": 3,
+      "phase": "完成首轮",
+      "days": [
+        {
+          "day": 1,
+          "weekday": "周一",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "plannedIf": 0,
+          "plannedTss": 0,
+          "slots": []
+        },
+        {
+          "day": 2,
+          "weekday": "周二",
+          "name": "换踏频爬坡",
+          "kind": "focus",
+          "seconds": 11400,
+          "plannedIf": 0.743,
+          "plannedTss": 175.0,
+          "slots": [
+            {
+              "title": "换踏频爬坡",
+              "seconds": 11400,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 70
+                },
+                {
+                  "seconds": 180,
+                  "ftpPercent": 98,
+                  "cadence": 60
+                },
+                {
+                  "seconds": 120,
+                  "ftpPercent": 98,
+                  "cadence": 90
+                },
+                {
+                  "seconds": 180,
+                  "ftpPercent": 98,
+                  "cadence": 60
+                },
+                {
+                  "seconds": 120,
+                  "ftpPercent": 98,
+                  "cadence": 90
+                },
+                {
+                  "seconds": 180,
+                  "ftpPercent": 98,
+                  "cadence": 60
+                },
+                {
+                  "seconds": 120,
+                  "ftpPercent": 98,
+                  "cadence": 90
+                },
+                {
+                  "seconds": 1800,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 180,
+                  "ftpPercent": 98,
+                  "cadence": 60
+                },
+                {
+                  "seconds": 120,
+                  "ftpPercent": 98,
+                  "cadence": 90
+                },
+                {
+                  "seconds": 180,
+                  "ftpPercent": 98,
+                  "cadence": 60
+                },
+                {
+                  "seconds": 120,
+                  "ftpPercent": 98,
+                  "cadence": 90
+                },
+                {
+                  "seconds": 180,
+                  "ftpPercent": 98,
+                  "cadence": 60
+                },
+                {
+                  "seconds": 120,
+                  "ftpPercent": 98,
+                  "cadence": 90
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 69
+                },
+                {
+                  "seconds": 2700,
+                  "ftpPercent": 69
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 48
+                }
+              ]
+            }
+          ],
+          "module": "WT-2",
+          "sourceWeek": 3,
+          "workStart": 900,
+          "workSeconds": 3600,
+          "cue": "每三分钟换轻档，提转两分钟。换挡前后保持功率平稳，关节不舒服就用自然踏频。"
+        },
+        {
+          "day": 3,
+          "weekday": "周三",
+          "name": "轻松耐力",
+          "kind": "endurance",
+          "seconds": 12300,
+          "plannedIf": 0.635,
+          "plannedTss": 137.6,
+          "slots": [
+            {
+              "title": "轻松耐力",
+              "seconds": 12300,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 64
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 64
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 64
+                },
+                {
+                  "seconds": 900,
+                  "ftpPercent": 64
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ],
+          "cue": "今天骑到能轻松聊天的程度，最后五分钟放慢。"
+        },
+        {
+          "day": 4,
+          "weekday": "周四",
+          "name": "稳定耐力",
+          "kind": "endurance",
+          "seconds": 10800,
+          "plannedIf": 0.683,
+          "plannedTss": 139.8,
+          "slots": [
+            {
+              "title": "稳定耐力",
+              "seconds": 10800,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 69
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 69
+                },
+                {
+                  "seconds": 3000,
+                  "ftpPercent": 69
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ],
+          "cue": "今天骑到能轻松聊天的程度，最后五分钟放慢。"
+        },
+        {
+          "day": 5,
+          "weekday": "周五",
+          "name": "轻松恢复",
+          "kind": "recovery",
+          "seconds": 3900,
+          "plannedIf": 0.496,
+          "plannedTss": 26.6,
+          "slots": [
+            {
+              "title": "轻松恢复",
+              "seconds": 3900,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 3300,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ],
+          "cue": "今天骑到能轻松聊天的程度，最后五分钟放慢。"
+        },
+        {
+          "day": 6,
+          "weekday": "周六",
+          "name": "长坡接进攻",
+          "kind": "focus",
+          "seconds": 16200,
+          "plannedIf": 0.745,
+          "plannedTss": 249.8,
+          "slots": [
+            {
+              "title": "长坡接进攻",
+              "seconds": 16200,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 70
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 69
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 69
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 69
+                },
+                {
+                  "seconds": 1800,
+                  "ftpPercent": 91
+                },
+                {
+                  "seconds": 1200,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 240,
+                  "ftpPercent": 99
+                },
+                {
+                  "seconds": 60,
+                  "ftpPercent": 115
+                },
+                {
+                  "seconds": 240,
+                  "ftpPercent": 99
+                },
+                {
+                  "seconds": 60,
+                  "ftpPercent": 115
+                },
+                {
+                  "seconds": 240,
+                  "ftpPercent": 99
+                },
+                {
+                  "seconds": 60,
+                  "ftpPercent": 115
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 48
+                }
+              ]
+            }
+          ],
+          "module": "WT-2",
+          "sourceWeek": 3,
+          "workStart": 11700,
+          "workSeconds": 3900,
+          "cue": "第一座坡留一点力。第二座坡每稳骑四分钟就加速一分钟，随后回到阈值附近。"
+        },
+        {
+          "day": 7,
+          "weekday": "周日",
+          "name": "轻松耐力",
+          "kind": "endurance",
+          "seconds": 13500,
+          "plannedIf": 0.635,
+          "plannedTss": 151.3,
+          "slots": [
+            {
+              "title": "轻松耐力",
+              "seconds": 13500,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 64
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 64
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 64
+                },
+                {
+                  "seconds": 2100,
+                  "ftpPercent": 64
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ],
+          "cue": "今天骑到能轻松聊天的程度，最后五分钟放慢。"
+        }
+      ],
+      "seconds": 68100,
+      "plannedTss": 880.1
+    },
+    {
+      "week": 4,
+      "phase": "恢复",
+      "days": [
+        {
+          "day": 1,
+          "weekday": "周一",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "plannedIf": 0,
+          "plannedTss": 0,
+          "slots": []
+        },
+        {
+          "day": 2,
+          "weekday": "周二",
+          "name": "减量耐力",
+          "kind": "endurance",
+          "seconds": 6000,
+          "plannedIf": 0.61,
+          "plannedTss": 62.0,
+          "slots": [
+            {
+              "title": "减量耐力",
+              "seconds": 6000,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 62
+                },
+                {
+                  "seconds": 1800,
+                  "ftpPercent": 62
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ],
+          "cue": "这周把时间留给恢复，轻松转腿，看看同样的功率是不是比之前更从容。"
+        },
+        {
+          "day": 3,
+          "weekday": "周三",
+          "name": "减量耐力",
+          "kind": "endurance",
+          "seconds": 6600,
+          "plannedIf": 0.611,
+          "plannedTss": 68.4,
+          "slots": [
+            {
+              "title": "减量耐力",
+              "seconds": 6600,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 62
+                },
+                {
+                  "seconds": 2400,
+                  "ftpPercent": 62
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ],
+          "cue": "这周把时间留给恢复，轻松转腿，看看同样的功率是不是比之前更从容。"
+        },
+        {
+          "day": 4,
+          "weekday": "周四",
+          "name": "减量耐力",
+          "kind": "endurance",
+          "seconds": 6000,
+          "plannedIf": 0.61,
+          "plannedTss": 62.0,
+          "slots": [
+            {
+              "title": "减量耐力",
+              "seconds": 6000,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 62
+                },
+                {
+                  "seconds": 1800,
+                  "ftpPercent": 62
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ],
+          "cue": "这周把时间留给恢复，轻松转腿，看看同样的功率是不是比之前更从容。"
+        },
+        {
+          "day": 5,
+          "weekday": "周五",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "plannedIf": 0,
+          "plannedTss": 0,
+          "slots": []
+        },
+        {
+          "day": 6,
+          "weekday": "周六",
+          "name": "减量耐力",
+          "kind": "endurance",
+          "seconds": 9900,
+          "plannedIf": 0.614,
+          "plannedTss": 103.6,
+          "slots": [
+            {
+              "title": "减量耐力",
+              "seconds": 9900,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 62
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 62
+                },
+                {
+                  "seconds": 2100,
+                  "ftpPercent": 62
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ],
+          "cue": "这周把时间留给恢复，轻松转腿，看看同样的功率是不是比之前更从容。"
+        },
+        {
+          "day": 7,
+          "weekday": "周日",
+          "name": "减量耐力",
+          "kind": "endurance",
+          "seconds": 7200,
+          "plannedIf": 0.612,
+          "plannedTss": 74.8,
+          "slots": [
+            {
+              "title": "减量耐力",
+              "seconds": 7200,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 62
+                },
+                {
+                  "seconds": 3000,
+                  "ftpPercent": 62
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ],
+          "cue": "这周把时间留给恢复，轻松转腿，看看同样的功率是不是比之前更从容。"
+        }
+      ],
+      "seconds": 35700,
+      "plannedTss": 370.8
+    },
+    {
+      "week": 5,
+      "phase": "转入专项",
+      "days": [
+        {
+          "day": 1,
+          "weekday": "周一",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "plannedIf": 0,
+          "plannedTss": 0,
+          "slots": []
+        },
+        {
+          "day": 2,
+          "weekday": "周二",
+          "name": "坡上四十秒变速",
+          "kind": "focus",
+          "seconds": 11100,
+          "plannedIf": 0.709,
+          "plannedTss": 155.0,
+          "slots": [
+            {
+              "title": "坡上四十秒变速",
+              "seconds": 11100,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 70
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 112
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 74
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 112
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 74
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 112
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 74
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 115
+                },
+                {
+                  "seconds": 480,
+                  "ftpPercent": 56
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 112
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 74
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 112
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 74
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 112
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 74
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 115
+                },
+                {
+                  "seconds": 480,
+                  "ftpPercent": 56
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 112
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 74
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 112
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 74
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 112
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 74
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 115
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 69
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 69
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 69
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 48
+                }
+              ]
+            }
+          ],
+          "module": "WT-2",
+          "sourceWeek": 1,
+          "workStart": 900,
+          "workSeconds": 1800,
+          "cue": "四十秒加速，四十秒缓一缓。最后一次加速过坡顶，然后轻踩下坡。"
+        },
+        {
+          "day": 3,
+          "weekday": "周三",
+          "name": "轻松耐力",
+          "kind": "endurance",
+          "seconds": 12300,
+          "plannedIf": 0.635,
+          "plannedTss": 137.6,
+          "slots": [
+            {
+              "title": "轻松耐力",
+              "seconds": 12300,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 64
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 64
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 64
+                },
+                {
+                  "seconds": 900,
+                  "ftpPercent": 64
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ],
+          "cue": "今天骑到能轻松聊天的程度，最后五分钟放慢。"
+        },
+        {
+          "day": 4,
+          "weekday": "周四",
+          "name": "稳定耐力",
+          "kind": "endurance",
+          "seconds": 10800,
+          "plannedIf": 0.683,
+          "plannedTss": 139.8,
+          "slots": [
+            {
+              "title": "稳定耐力",
+              "seconds": 10800,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 69
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 69
+                },
+                {
+                  "seconds": 3000,
+                  "ftpPercent": 69
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ],
+          "cue": "今天骑到能轻松聊天的程度，最后五分钟放慢。"
+        },
+        {
+          "day": 5,
+          "weekday": "周五",
+          "name": "轻松恢复",
+          "kind": "recovery",
+          "seconds": 3600,
+          "plannedIf": 0.496,
+          "plannedTss": 24.6,
+          "slots": [
+            {
+              "title": "轻松恢复",
+              "seconds": 3600,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 3000,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ],
+          "cue": "今天骑到能轻松聊天的程度，最后五分钟放慢。"
+        },
+        {
+          "day": 6,
+          "weekday": "周六",
+          "name": "长坡接进攻",
+          "kind": "focus",
+          "seconds": 16200,
+          "plannedIf": 0.745,
+          "plannedTss": 249.8,
+          "slots": [
+            {
+              "title": "长坡接进攻",
+              "seconds": 16200,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 70
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 69
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 69
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 69
+                },
+                {
+                  "seconds": 1800,
+                  "ftpPercent": 91
+                },
+                {
+                  "seconds": 1200,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 240,
+                  "ftpPercent": 99
+                },
+                {
+                  "seconds": 60,
+                  "ftpPercent": 115
+                },
+                {
+                  "seconds": 240,
+                  "ftpPercent": 99
+                },
+                {
+                  "seconds": 60,
+                  "ftpPercent": 115
+                },
+                {
+                  "seconds": 240,
+                  "ftpPercent": 99
+                },
+                {
+                  "seconds": 60,
+                  "ftpPercent": 115
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 48
+                }
+              ]
+            }
+          ],
+          "module": "WT-2",
+          "sourceWeek": 1,
+          "workStart": 11700,
+          "workSeconds": 3900,
+          "cue": "第一座坡留一点力。第二座坡每稳骑四分钟就加速一分钟，随后回到阈值附近。"
+        },
+        {
+          "day": 7,
+          "weekday": "周日",
+          "name": "轻松耐力",
+          "kind": "endurance",
+          "seconds": 12900,
+          "plannedIf": 0.635,
+          "plannedTss": 144.4,
+          "slots": [
+            {
+              "title": "轻松耐力",
+              "seconds": 12900,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 64
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 64
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 64
+                },
+                {
+                  "seconds": 1500,
+                  "ftpPercent": 64
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ],
+          "cue": "今天骑到能轻松聊天的程度，最后五分钟放慢。"
+        }
+      ],
+      "seconds": 66900,
+      "plannedTss": 851.2
+    },
+    {
+      "week": 6,
+      "phase": "巩固",
+      "days": [
+        {
+          "day": 1,
+          "weekday": "周一",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "plannedIf": 0,
+          "plannedTss": 0,
+          "slots": []
+        },
+        {
+          "day": 2,
+          "weekday": "周二",
+          "name": "坡上四十秒变速",
+          "kind": "focus",
+          "seconds": 11700,
+          "plannedIf": 0.721,
+          "plannedTss": 168.7,
+          "slots": [
+            {
+              "title": "坡上四十秒变速",
+              "seconds": 11700,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 70
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 115
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 74
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 115
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 74
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 115
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 74
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 115
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 74
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 115
+                },
+                {
+                  "seconds": 480,
+                  "ftpPercent": 56
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 115
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 74
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 115
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 74
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 115
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 74
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 115
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 74
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 115
+                },
+                {
+                  "seconds": 480,
+                  "ftpPercent": 56
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 115
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 74
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 115
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 74
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 115
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 74
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 115
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 74
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 115
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 69
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 69
+                },
+                {
+                  "seconds": 960,
+                  "ftpPercent": 69
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 48
+                }
+              ]
+            }
+          ],
+          "module": "WT-2",
+          "sourceWeek": 2,
+          "workStart": 900,
+          "workSeconds": 2040,
+          "cue": "四十秒加速，四十秒缓一缓。最后一次加速过坡顶，然后轻踩下坡。"
+        },
+        {
+          "day": 3,
+          "weekday": "周三",
+          "name": "轻松耐力",
+          "kind": "endurance",
+          "seconds": 12900,
+          "plannedIf": 0.635,
+          "plannedTss": 144.4,
+          "slots": [
+            {
+              "title": "轻松耐力",
+              "seconds": 12900,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 64
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 64
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 64
+                },
+                {
+                  "seconds": 1500,
+                  "ftpPercent": 64
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ],
+          "cue": "今天骑到能轻松聊天的程度，最后五分钟放慢。"
+        },
+        {
+          "day": 4,
+          "weekday": "周四",
+          "name": "稳定耐力",
+          "kind": "endurance",
+          "seconds": 11400,
+          "plannedIf": 0.683,
+          "plannedTss": 147.7,
+          "slots": [
+            {
+              "title": "稳定耐力",
+              "seconds": 11400,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 69
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 69
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 69
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ],
+          "cue": "今天骑到能轻松聊天的程度，最后五分钟放慢。"
+        },
+        {
+          "day": 5,
+          "weekday": "周五",
+          "name": "轻松恢复",
+          "kind": "recovery",
+          "seconds": 3900,
+          "plannedIf": 0.496,
+          "plannedTss": 26.6,
+          "slots": [
+            {
+              "title": "轻松恢复",
+              "seconds": 3900,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 3300,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ],
+          "cue": "今天骑到能轻松聊天的程度，最后五分钟放慢。"
+        },
+        {
+          "day": 6,
+          "weekday": "周六",
+          "name": "长坡接进攻",
+          "kind": "focus",
+          "seconds": 17100,
+          "plannedIf": 0.757,
+          "plannedTss": 271.9,
+          "slots": [
+            {
+              "title": "长坡接进攻",
+              "seconds": 17100,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 70
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 69
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 69
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 69
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 69
+                },
+                {
+                  "seconds": 2100,
+                  "ftpPercent": 91
+                },
+                {
+                  "seconds": 1200,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 240,
+                  "ftpPercent": 99
+                },
+                {
+                  "seconds": 60,
+                  "ftpPercent": 115
+                },
+                {
+                  "seconds": 240,
+                  "ftpPercent": 99
+                },
+                {
+                  "seconds": 60,
+                  "ftpPercent": 115
+                },
+                {
+                  "seconds": 240,
+                  "ftpPercent": 99
+                },
+                {
+                  "seconds": 60,
+                  "ftpPercent": 115
+                },
+                {
+                  "seconds": 240,
+                  "ftpPercent": 99
+                },
+                {
+                  "seconds": 60,
+                  "ftpPercent": 115
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 48
+                }
+              ]
+            }
+          ],
+          "module": "WT-2",
+          "sourceWeek": 2,
+          "workStart": 12000,
+          "workSeconds": 4500,
+          "cue": "第一座坡留一点力。第二座坡每稳骑四分钟就加速一分钟，随后回到阈值附近。"
+        },
+        {
+          "day": 7,
+          "weekday": "周日",
+          "name": "轻松耐力",
+          "kind": "endurance",
+          "seconds": 13500,
+          "plannedIf": 0.635,
+          "plannedTss": 151.3,
+          "slots": [
+            {
+              "title": "轻松耐力",
+              "seconds": 13500,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 64
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 64
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 64
+                },
+                {
+                  "seconds": 2100,
+                  "ftpPercent": 64
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ],
+          "cue": "今天骑到能轻松聊天的程度，最后五分钟放慢。"
+        }
+      ],
+      "seconds": 70500,
+      "plannedTss": 910.6
+    },
+    {
+      "week": 7,
+      "phase": "重点周",
+      "days": [
+        {
+          "day": 1,
+          "weekday": "周一",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "plannedIf": 0,
+          "plannedTss": 0,
+          "slots": []
+        },
+        {
+          "day": 2,
+          "weekday": "周二",
+          "name": "坡上四十秒变速",
+          "kind": "focus",
+          "seconds": 12600,
+          "plannedIf": 0.722,
+          "plannedTss": 182.5,
+          "slots": [
+            {
+              "title": "坡上四十秒变速",
+              "seconds": 12600,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 70
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 118
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 74
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 118
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 74
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 118
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 74
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 118
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 74
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 115
+                },
+                {
+                  "seconds": 480,
+                  "ftpPercent": 56
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 118
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 74
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 118
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 74
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 118
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 74
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 118
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 74
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 115
+                },
+                {
+                  "seconds": 480,
+                  "ftpPercent": 56
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 118
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 74
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 118
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 74
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 118
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 74
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 118
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 74
+                },
+                {
+                  "seconds": 40,
+                  "ftpPercent": 115
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 69
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 69
+                },
+                {
+                  "seconds": 1860,
+                  "ftpPercent": 69
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 48
+                }
+              ]
+            }
+          ],
+          "module": "WT-2",
+          "sourceWeek": 3,
+          "workStart": 900,
+          "workSeconds": 2040,
+          "cue": "四十秒加速，四十秒缓一缓。最后一次加速过坡顶，然后轻踩下坡。"
+        },
+        {
+          "day": 3,
+          "weekday": "周三",
+          "name": "轻松耐力",
+          "kind": "endurance",
+          "seconds": 13500,
+          "plannedIf": 0.635,
+          "plannedTss": 151.3,
+          "slots": [
+            {
+              "title": "轻松耐力",
+              "seconds": 13500,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 64
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 64
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 64
+                },
+                {
+                  "seconds": 2100,
+                  "ftpPercent": 64
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ],
+          "cue": "今天骑到能轻松聊天的程度，最后五分钟放慢。"
+        },
+        {
+          "day": 4,
+          "weekday": "周四",
+          "name": "稳定耐力",
+          "kind": "endurance",
+          "seconds": 11700,
+          "plannedIf": 0.683,
+          "plannedTss": 151.7,
+          "slots": [
+            {
+              "title": "稳定耐力",
+              "seconds": 11700,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 69
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 69
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 69
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 69
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ],
+          "cue": "今天骑到能轻松聊天的程度，最后五分钟放慢。"
+        },
+        {
+          "day": 5,
+          "weekday": "周五",
+          "name": "轻松恢复",
+          "kind": "recovery",
+          "seconds": 4200,
+          "plannedIf": 0.496,
+          "plannedTss": 28.7,
+          "slots": [
+            {
+              "title": "轻松恢复",
+              "seconds": 4200,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ],
+          "cue": "今天骑到能轻松聊天的程度，最后五分钟放慢。"
+        },
+        {
+          "day": 6,
+          "weekday": "周六",
+          "name": "长坡接进攻",
+          "kind": "focus",
+          "seconds": 18000,
+          "plannedIf": 0.758,
+          "plannedTss": 287.3,
+          "slots": [
+            {
+              "title": "长坡接进攻",
+              "seconds": 18000,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 50
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 70
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 69
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 69
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 69
+                },
+                {
+                  "seconds": 900,
+                  "ftpPercent": 69
+                },
+                {
+                  "seconds": 2400,
+                  "ftpPercent": 91
+                },
+                {
+                  "seconds": 1200,
+                  "ftpPercent": 60
+                },
+                {
+                  "seconds": 240,
+                  "ftpPercent": 99
+                },
+                {
+                  "seconds": 60,
+                  "ftpPercent": 115
+                },
+                {
+                  "seconds": 240,
+                  "ftpPercent": 99
+                },
+                {
+                  "seconds": 60,
+                  "ftpPercent": 115
+                },
+                {
+                  "seconds": 240,
+                  "ftpPercent": 99
+                },
+                {
+                  "seconds": 60,
+                  "ftpPercent": 115
+                },
+                {
+                  "seconds": 240,
+                  "ftpPercent": 99
+                },
+                {
+                  "seconds": 60,
+                  "ftpPercent": 115
+                },
+                {
+                  "seconds": 600,
+                  "ftpPercent": 48
+                }
+              ]
+            }
+          ],
+          "module": "WT-2",
+          "sourceWeek": 3,
+          "workStart": 12600,
+          "workSeconds": 4800,
+          "cue": "第一座坡留一点力。第二座坡每稳骑四分钟就加速一分钟，随后回到阈值附近。"
+        },
+        {
+          "day": 7,
+          "weekday": "周日",
+          "name": "轻松耐力",
+          "kind": "endurance",
+          "seconds": 14400,
+          "plannedIf": 0.635,
+          "plannedTss": 161.5,
+          "slots": [
+            {
+              "title": "轻松耐力",
+              "seconds": 14400,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 64
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 64
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 64
+                },
+                {
+                  "seconds": 3000,
+                  "ftpPercent": 64
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ],
+          "cue": "今天骑到能轻松聊天的程度，最后五分钟放慢。"
+        }
+      ],
+      "seconds": 74400,
+      "plannedTss": 963.0
+    },
+    {
+      "week": 8,
+      "phase": "减量与回顾",
+      "days": [
+        {
+          "day": 1,
+          "weekday": "周一",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "plannedIf": 0,
+          "plannedTss": 0,
+          "slots": []
+        },
+        {
+          "day": 2,
+          "weekday": "周二",
+          "name": "减量耐力",
+          "kind": "endurance",
+          "seconds": 6000,
+          "plannedIf": 0.61,
+          "plannedTss": 62.0,
+          "slots": [
+            {
+              "title": "减量耐力",
+              "seconds": 6000,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 62
+                },
+                {
+                  "seconds": 1800,
+                  "ftpPercent": 62
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ],
+          "cue": "这周把时间留给恢复，轻松转腿，看看同样的功率是不是比之前更从容。"
+        },
+        {
+          "day": 3,
+          "weekday": "周三",
+          "name": "减量耐力",
+          "kind": "endurance",
+          "seconds": 7200,
+          "plannedIf": 0.612,
+          "plannedTss": 74.8,
+          "slots": [
+            {
+              "title": "减量耐力",
+              "seconds": 7200,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 62
+                },
+                {
+                  "seconds": 3000,
+                  "ftpPercent": 62
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ],
+          "cue": "这周把时间留给恢复，轻松转腿，看看同样的功率是不是比之前更从容。"
+        },
+        {
+          "day": 4,
+          "weekday": "周四",
+          "name": "减量耐力",
+          "kind": "endurance",
+          "seconds": 6000,
+          "plannedIf": 0.61,
+          "plannedTss": 62.0,
+          "slots": [
+            {
+              "title": "减量耐力",
+              "seconds": 6000,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 62
+                },
+                {
+                  "seconds": 1800,
+                  "ftpPercent": 62
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ],
+          "cue": "这周把时间留给恢复，轻松转腿，看看同样的功率是不是比之前更从容。"
+        },
+        {
+          "day": 5,
+          "weekday": "周五",
+          "name": "休息",
+          "kind": "rest",
+          "seconds": 0,
+          "plannedIf": 0,
+          "plannedTss": 0,
+          "slots": []
+        },
+        {
+          "day": 6,
+          "weekday": "周六",
+          "name": "减量耐力",
+          "kind": "endurance",
+          "seconds": 10800,
+          "plannedIf": 0.614,
+          "plannedTss": 113.2,
+          "slots": [
+            {
+              "title": "减量耐力",
+              "seconds": 10800,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 62
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 62
+                },
+                {
+                  "seconds": 3000,
+                  "ftpPercent": 62
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ],
+          "cue": "这周把时间留给恢复，轻松转腿，看看同样的功率是不是比之前更从容。"
+        },
+        {
+          "day": 7,
+          "weekday": "周日",
+          "name": "减量耐力",
+          "kind": "endurance",
+          "seconds": 8100,
+          "plannedIf": 0.612,
+          "plannedTss": 84.4,
+          "slots": [
+            {
+              "title": "减量耐力",
+              "seconds": 8100,
+              "steps": [
+                {
+                  "seconds": 300,
+                  "ftpPercent": 48
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 62
+                },
+                {
+                  "seconds": 3600,
+                  "ftpPercent": 62
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 62
+                },
+                {
+                  "seconds": 300,
+                  "ftpPercent": 46
+                }
+              ]
+            }
+          ],
+          "cue": "这周把时间留给恢复，轻松转腿，看看同样的功率是不是比之前更从容。"
+        }
+      ],
+      "seconds": 38100,
+      "plannedTss": 396.4
+    }
+  ],
+  "evidence": [
+    {
+      "id": "WT",
+      "title": "兰达",
+      "url": "https://lecol.cc/blogs/content/training-pro-team-training-mikel-landa-climbing-guide",
+      "note": "本人分享交替踏频爬坡、40 秒变速和长坡接进攻。保留动作顺序，以相对功率替代绝对瓦数差。"
+    },
+    {
+      "id": "G",
+      "title": "公共指南",
+      "url": "https://odphp.health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf",
+      "note": "一般成人从少量开始，逐渐增加时间与强度。没有规定本库的功率、周量或级别。"
+    },
+    {
+      "id": "Q",
+      "title": "系统综述",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28095074/",
+      "note": "低踏频训练优于常规踏频的证据不足。低转速只是专项选择，不适即换轻档或退出。"
+    },
+    {
+      "id": "V",
+      "title": "急性对照",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32982801/",
+      "note": "恒功率和变功率骑行的生理反应比较。只支持区分两类负荷，不证明特定比赛战术更优。"
+    },
+    {
+      "id": "E",
+      "title": "个案观察",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37709277/",
+      "note": "两名环法前五车手的备赛以低强度为主。仅作训练分布背景，不提供普适周量或个人处方。"
+    },
+    {
+      "id": "L",
+      "title": "训练干预",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21812820/",
+      "note": "受训骑手分组做4×4、4×8或4×16分钟，按可持续完成的最高强度执行。借用时长，固定FTP、组数及组合为改编。"
+    }
+  ]
+}
